@@ -8,6 +8,8 @@ body {
 
 header {
     position: fixed;
+    top: 0;
+    z-index: 10;
     width: 100%;
     background-color: #00000070;
     border-bottom: 0.3dvh solid #464646;
@@ -23,16 +25,107 @@ h2 {
     margin: 1dvh;
 }
 
+/* Chronologie verticale : les articles se répartissent le long d'une flèche centrale */
+
 main {
-    padding-top: 10dvh;
+    --timeline-color: #05e5f0;
+    --timeline-width: 0.4dvh;
+    --timeline-offset: 5dvh; /* espace entre l'axe et les cartes */
+    --card-width: min(32dvh, 38%);
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0dvh;
+    padding: 12dvh 0 10dvh;
+}
+
+/* Axe central */
+main::before {
+    content: "";
+    position: absolute;
+    top: 8dvh;
+    bottom: 5dvh;
+    left: 50%;
+    width: var(--timeline-width);
+    transform: translateX(-50%);
+    border-radius: var(--timeline-width);
+    background: linear-gradient(to bottom, #05e5f080, var(--timeline-color));
+    box-shadow: 0 0 1.5dvh #05e5f080;
+}
+
+/* Pointe de la flèche, orientée vers le bas (sens chronologique) */
+main::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 2dvh;
+    transform: translateX(-50%);
+    border-left: 1.4dvh solid transparent;
+    border-right: 1.4dvh solid transparent;
+    border-top: 3dvh solid var(--timeline-color);
 }
 
 article {
-    display: inline-block;
-    width: 30dvh;
-    border: 0.2dvh solid #05e5f0;
+    position: relative;
+    box-sizing: border-box;
+    width: var(--card-width);
+    border: 0.2dvh solid var(--timeline-color);
     border-radius: 2dvh;
     background-color: #061cc550;
+}
+
+/* Pastille posée sur l'axe et accroche reliant la carte à l'axe */
+article::before,
+article::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    background-color: var(--timeline-color);
+}
+
+article::before {
+    width: 1.6dvh;
+    height: 1.6dvh;
+    border-radius: 50%;
+    box-shadow: 0 0 1.2dvh var(--timeline-color);
+}
+
+article::after {
+    width: var(--timeline-offset);
+    height: 0.2dvh;
+}
+
+/* Cartes de gauche */
+.left {
+    align-self: flex-start;
+    margin-left: calc(50% - var(--card-width) - var(--timeline-offset));
+}
+
+.left::before {
+    right: calc(-1 * var(--timeline-offset));
+    transform: translate(50%, -50%);
+}
+
+.left::after {
+    right: calc(-1 * var(--timeline-offset));
+    transform: translateY(-50%);
+}
+
+/* Cartes de droite */
+.right {
+    align-self: flex-end;
+    margin-right: calc(50% - var(--card-width) - var(--timeline-offset));
+}
+
+.right::before {
+    left: calc(-1 * var(--timeline-offset));
+    transform: translate(-50%, -50%);
+}
+
+.right::after {
+    left: calc(-1 * var(--timeline-offset));
+    transform: translateY(-50%);
 }
 
 article > img {
@@ -48,4 +141,12 @@ article > p {
 .description {
     padding: 1dvh;
     text-align: justify;
+}
+
+/* Écrans très étroits : on réduit l'écart à l'axe pour éviter tout chevauchement */
+@media (max-width: 480px) {
+    main {
+        --timeline-offset: 2dvh;
+        --card-width: 36%;
+    }
 }
