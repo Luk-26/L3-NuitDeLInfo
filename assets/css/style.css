@@ -89,7 +89,7 @@ article::before {
     height: 1.6dvh;
     border-radius: 50%;
     box-shadow: 0 0 1.2dvh var(--timeline-color);
-}
+} 
 
 article::after {
     width: var(--timeline-offset);
