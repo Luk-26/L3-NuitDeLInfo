@@ -2,20 +2,50 @@ body {
     background: linear-gradient(#090081, #070044);
     color: #ff8c00;
     margin: 0;
+    text-align: center;
+    font-size: 2dvh;
 }
 
 header {
     position: fixed;
     width: 100%;
-    height: 8dvh;
     background-color: #00000070;
     border-bottom: 0.3dvh solid #464646;
 }
 
 h1 {
-    text-align: center;
+    font-size: 5dvh;
+    margin: 1dvh;
+}
+
+h2 {
+    font-size: 3dvh;
+    margin: 1dvh;
 }
 
 main {
     padding-top: 10dvh;
+}
+
+article {
+    display: inline-block;
+    width: 30dvh;
+    border: 0.2dvh solid #05e5f0;
+    border-radius: 2dvh;
+    background-color: #061cc550;
+}
+
+article > img {
+    width: 100%;
+    border-top-left-radius: 2dvh;
+    border-top-right-radius: 2dvh;
+}
+
+article > p {
+    margin: 0;
+}
+
+.description {
+    padding: 1dvh;
+    text-align: justify;
 }
