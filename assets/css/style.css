@@ -11,13 +11,68 @@ header {
     top: 0;
     z-index: 10;
     width: 100%;
-    background-color: #00000070;
+    padding-bottom: 1dvh;
+    background-color: #050038d9;
+    backdrop-filter: blur(6px);
     border-bottom: 0.3dvh solid #464646;
 }
 
 h1 {
     font-size: 5dvh;
     margin: 1dvh;
+}
+
+.filtres-themes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.7dvh 0.9dvh;
+    padding: 0 1.5dvh;
+}
+
+.filtre-theme {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7dvh;
+    padding: 0.45dvh 1.1dvh;
+    border: 0.2dvh solid #464646;
+    border-radius: 999px;
+    background-color: #00000050;
+    color: #ff8c0090;
+    font: inherit;
+    font-size: 1.5dvh;
+    cursor: pointer;
+    transition: border-color 0.2s, background-color 0.2s, color 0.2s, box-shadow 0.2s, opacity 0.2s;
+}
+
+/* Indicateur visuel du switch on/off */
+.filtre-theme::before {
+    content: "";
+    width: 1.1dvh;
+    height: 1.1dvh;
+    border-radius: 50%;
+    background-color: #464646;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.filtre-theme[aria-pressed="true"] {
+    border-color: #05e5f0;
+    background-color: #061cc580;
+    color: #ff8c00;
+    box-shadow: 0 0 0.9dvh #05e5f050;
+}
+
+.filtre-theme[aria-pressed="true"]::before {
+    background-color: #05e5f0;
+    box-shadow: 0 0 0.7dvh #05e5f0;
+}
+
+.filtre-theme[aria-pressed="false"] {
+    opacity: 0.65;
+}
+
+.filtre-theme:hover {
+    border-color: #ff8c00;
 }
 
 h2 {
@@ -33,19 +88,20 @@ main {
     --timeline-offset: 5dvh;
     /* espace entre l'axe et les cartes */
     --card-width: min(32dvh, 38%);
+    --header-height: 14dvh;
 
     position: relative;
     display: flex;
     flex-direction: column;
     gap: 0dvh;
-    padding: 12dvh 0 10dvh;
+    padding: calc(var(--header-height) + 3dvh) 0 10dvh;
 }
 
 /* Axe central */
 main::before {
     content: "";
     position: absolute;
-    top: 8dvh;
+    top: var(--header-height);
     bottom: 5dvh;
     left: 50%;
     width: var(--timeline-width);
@@ -74,6 +130,10 @@ article {
     border: 0.2dvh solid var(--timeline-color);
     border-radius: 2dvh;
     background-color: #061cc550;
+}
+
+article[hidden] {
+    display: none;
 }
 
 /* Pastille posée sur l'axe et accroche reliant la carte à l'axe */

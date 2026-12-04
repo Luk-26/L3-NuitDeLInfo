@@ -30,13 +30,14 @@ function formerEtoiles(impact) {
 
 /**
  * Crée la carte d'un événement.
- * @param {{nom: string, date: string, lienImage: string, desc: string, impact: number}} evenement
+ * @param {{nom: string, date: string|number, lienImage: string, desc: string, impact: number, theme?: string}} evenement
  * @param {number} index Position dans la chronologie (pour l'alternance gauche/droite).
  * @returns {HTMLElement}
  */
 function creerCarte(evenement, index) {
     const carte = document.createElement("article");
     carte.className = index % 2 === 0 ? "left" : "right";
+    carte.dataset.theme = evenement.theme || "";
 
     const image = document.createElement("img");
     image.src = evenement.lienImage || IMAGE_PAR_DEFAUT;
@@ -58,6 +59,14 @@ function creerCarte(evenement, index) {
     dateItalique.textContent = evenement.date;
     date.appendChild(dateItalique);
     carte.appendChild(date);
+
+    if (evenement.theme) {
+        const theme = document.createElement("p");
+        const themeItalique = document.createElement("em");
+        themeItalique.textContent = "(" + evenement.theme + ")";
+        theme.appendChild(themeItalique);
+        carte.appendChild(theme);
+    }
 
     const description = document.createElement("p");
     description.className = "description";
@@ -180,6 +189,109 @@ function afficherMessage(conteneur, texte) {
 }
 
 /**
+ * Met à jour la marge haute du <main> pour qu'elle suive la hauteur réelle du <header>.
+ */
+function mettreAJourHauteurHeader() {
+    const header = document.querySelector("header");
+    const conteneur = document.querySelector("main");
+    if (header && conteneur) {
+        conteneur.style.setProperty("--header-height", header.offsetHeight + "px");
+    }
+}
+
+/**
+ * Filtre les cartes affichées selon les thèmes actifs et rééquilibre gauche/droite.
+ * @param {HTMLElement} conteneur
+ * @param {Set<string>} themesActifs
+ */
+function appliquerFiltresThemes(conteneur, themesActifs) {
+    let indexVisible = 0;
+
+    conteneur.querySelectorAll("article").forEach(function (carte) {
+        const theme = carte.dataset.theme;
+        const visible = !theme || themesActifs.has(theme);
+        carte.hidden = !visible;
+        if (visible) {
+            carte.className = indexVisible % 2 === 0 ? "left" : "right";
+            indexVisible += 1;
+        }
+    });
+
+    const messageExistant = conteneur.querySelector(".message-filtre");
+    if (indexVisible === 0) {
+        if (!messageExistant) {
+            const message = document.createElement("p");
+            message.className = "message message-filtre";
+            message.textContent = "Aucun événement ne correspond aux thèmes sélectionnés.";
+            conteneur.appendChild(message);
+        }
+    } else if (messageExistant) {
+        messageExistant.remove();
+    }
+}
+
+/**
+ * Génère dans le header la ligne de switchs on/off (tous actifs par défaut).
+ * @param {HTMLElement} conteneur
+ * @param {Array<{theme?: string}>} evenements
+ */
+function initialiserFiltresThemes(conteneur, evenements) {
+    const header = document.querySelector("header");
+    if (!header) {
+        return;
+    }
+
+    let barre = header.querySelector("#filtres-themes");
+    if (!barre) {
+        barre = document.createElement("nav");
+        barre.id = "filtres-themes";
+        barre.className = "filtres-themes";
+        barre.setAttribute("aria-label", "Filtrer par thème");
+        header.appendChild(barre);
+    }
+
+    const themes = Array.from(
+        new Set(
+            evenements
+                .map(function (evenement) {
+                    return evenement.theme;
+                })
+                .filter(Boolean)
+        )
+    ).sort(function (a, b) {
+        return a.localeCompare(b, "fr");
+    });
+
+    barre.replaceChildren();
+    if (!themes.length) {
+        return;
+    }
+
+    const themesActifs = new Set(themes);
+
+    themes.forEach(function (theme) {
+        const bouton = document.createElement("button");
+        bouton.type = "button";
+        bouton.className = "filtre-theme";
+        bouton.textContent = theme;
+        bouton.setAttribute("aria-pressed", "true");
+
+        bouton.addEventListener("click", function () {
+            const estActif = !themesActifs.has(theme);
+            if (estActif) {
+                themesActifs.add(theme);
+            } else {
+                themesActifs.delete(theme);
+            }
+            bouton.setAttribute("aria-pressed", String(estActif));
+            appliquerFiltresThemes(conteneur, themesActifs);
+        });
+
+        barre.appendChild(bouton);
+    });
+}
+
+/**
  * Récupère les événements du JSON et les injecte dans le <main>.
  */
 async function chargerChronologie() {
@@ -201,14 +313,15 @@ async function chargerChronologie() {
         }
 
         // On retire les cartes statiques de la maquette et une éventuelle ancre précédente.
-        conteneur.querySelectorAll("article, .ancre-aujourdhui").forEach(function (element) {
+        conteneur.querySelectorAll("article, .ancre-aujourdhui, .message").forEach(function (element) {
             element.remove();
         });
 
+        const evenementsTries = trierEvenements(evenements);
         const ancre = creerAncreAujourdhui();
         let ancreInseree = false;
 
-        trierEvenements(evenements).forEach(function (evenement, index) {
+        evenementsTries.forEach(function (evenement, index) {
             if (!ancreInseree && extraireAnnee(evenement.date) >= ANNEE_PIVOT_FUTUR) {
                 conteneur.appendChild(ancre);
                 ancreInseree = true;
@@ -220,6 +333,8 @@ async function chargerChronologie() {
             conteneur.appendChild(ancre);
         }
 
+        initialiserFiltresThemes(conteneur, evenementsTries);
+        mettreAJourHauteurHeader();
         centrerSurAncre(ancre);
     } catch (erreur) {
         console.error("Impossible de charger la chronologie :", erreur);
@@ -230,6 +345,8 @@ async function chargerChronologie() {
         );
     }
 }
+
+window.addEventListener("resize", mettreAJourHauteurHeader, { passive: true });
 
 // Le script peut être chargé avant ou après la fin du chargement du DOM.
 if (document.readyState === "loading") {

@@ -5,7 +5,8 @@
         "date": "2027",
         "lienImage": "",
         "desc": "Dès janvier, une succession de catastrophes climatiques et un rapport conjoint du GIEC et de l'ONU provoquent une mobilisation internationale sans précédent. Greenpeace et plusieurs milliers d'associations organisent des manifestations coordonnées.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Environnement"
     },
     {
         "id": 2,
@@ -13,7 +14,8 @@
         "date": "2027",
         "lienImage": "",
         "desc": "Une coalition internationale de scientifiques, d'étudiants, d'ONG et de citoyens se constitue pour défendre les intérêts des générations futures auprès des gouvernements.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 3,
@@ -21,7 +23,8 @@
         "date": "2027",
         "lienImage": "",
         "desc": "L'Union européenne débloque des investissements massifs dans les transports collectifs, les pistes cyclables et les infrastructures ferroviaires afin de réduire l'utilisation des véhicules individuels.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Mobilité"
     },
     {
         "id": 4,
@@ -29,7 +32,8 @@
         "date": "2027",
         "lienImage": "",
         "desc": "Inspirée du modèle français, l'ONU, avec le soutien de l'UE, propose une norme commune permettant aux consommateurs d'évaluer la durée de vie et la réparabilité des produits.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 5,
@@ -37,7 +41,8 @@
         "date": "2027",
         "lienImage": "",
         "desc": "L'UNESCO accompagne une quarantaine de pays dans l'intégration obligatoire des enjeux environnementaux et énergétiques aux programmes scolaires.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Société & Éducation"
     },
     {
         "id": 6,
@@ -45,7 +50,8 @@
         "date": "2027",
         "lienImage": "",
         "desc": "L'UNESCO, à l'initiative de l'AGF, instaure une journée annuelle consacrée aux conséquences à long terme des décisions humaines.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 7,
@@ -53,7 +59,8 @@
         "date": "2027",
         "lienImage": "",
         "desc": "Plusieurs municipalités françaises et belges interdisent la circulation automobile devant certaines écoles afin de réduire la pollution et les accidents.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Mobilité"
     },
     {
         "id": 8,
@@ -61,7 +68,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "Sous la pression de Greenpeace et de l'Alliance pour les générations futures, le Parlement européen interdit progressivement les vols privés de convenance, avec des exceptions médicales et de sécurité.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Mobilité"
     },
     {
         "id": 9,
@@ -69,7 +77,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "La France, l'Allemagne, l'Espagne et plusieurs autres États européens s'engagent à réduire de moitié les déplacements urbains en voiture individuelle d'ici 2040.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Mobilité"
     },
     {
         "id": 10,
@@ -77,7 +86,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "Plusieurs métropoles européennes, asiatiques et sud-américaines financent la gratuité des transports par des taxes sur les véhicules lourds et les parkings privés.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Mobilité"
     },
     {
         "id": 11,
@@ -85,7 +95,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "La CNIL et ses homologues européens participent à l'élaboration d'une charte renforçant le contrôle des citoyens sur leurs données personnelles.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 12,
@@ -93,7 +104,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "Des entreprises technologiques et des organismes publics développent des assistants IA capables de faciliter l'apprentissage, les démarches administratives et l'accès aux droits.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 13,
@@ -101,7 +113,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "La FAO, des universités et des coopératives agricoles constituent une banque ouverte de semences résistantes aux sécheresses et aux maladies.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 14,
@@ -109,7 +122,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "La CNIL et l'ADEME élaborent un label évaluant la consommation énergétique, l'accessibilité et le respect de la vie privée des services numériques.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Numérique & IA"
     },
     {
         "id": 15,
@@ -117,7 +131,8 @@
         "date": "2028",
         "lienImage": "",
         "desc": "Le Danemark et la Finlande expérimentent des budgets carbone individuels volontaires auprès de citoyens participants.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 16,
@@ -125,7 +140,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "Sous l'impulsion du Brésil, de la France, de l'Afrique du Sud et d'économistes spécialisés dans les inégalités, une coalition internationale instaure une taxation minimale des patrimoines milliardaires.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Économie & Travail"
     },
     {
         "id": 17,
@@ -133,7 +149,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "Paris, Amsterdam, Barcelone et plusieurs métropoles asiatiques restreignent fortement la circulation automobile privée, avec des exceptions pour les personnes dépendantes et certains professionnels.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Mobilité"
     },
     {
         "id": 18,
@@ -141,7 +158,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "L'Union européenne impose progressivement la disponibilité des pièces détachées pendant dix ans et interdit certaines pratiques empêchant volontairement la réparation.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 19,
@@ -149,7 +167,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "Une alliance entre compagnies ferroviaires publiques européennes crée un réseau international de trains de nuit à tarifs accessibles.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Mobilité"
     },
     {
         "id": 20,
@@ -157,7 +176,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "Les industriels européens doivent communiquer l'origine, l'empreinte carbone et les conditions de fabrication de leurs produits.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 21,
@@ -165,7 +185,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "Des collectivités françaises et scandinaves imposent aux nouveaux centres de données de valoriser leur chaleur lorsque cela est techniquement possible.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Énergie"
     },
     {
         "id": 22,
@@ -173,7 +194,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "Des municipalités européennes financent des établissements permettant d'emprunter gratuitement des outils, des appareils électroniques et du matériel de bricolage.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 23,
@@ -181,7 +203,8 @@
         "date": "2029",
         "lienImage": "",
         "desc": "Plusieurs collectivités françaises imposent de nouvelles conditions environnementales à leurs fournisseurs.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 24,
@@ -189,7 +212,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "L'Agence internationale de l'énergie confirme que les investissements dans les énergies bas-carbone, l'électrification et la sobriété ont permis d'inverser durablement la tendance mondiale.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Environnement"
     },
     {
         "id": 25,
@@ -197,7 +221,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "Une coalition d'États instaure un quota individuel d'émissions liées aux vols de loisir sur dix ans, accompagné d'exceptions justifiées et d'alternatives ferroviaires.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Mobilité"
     },
     {
         "id": 26,
@@ -205,7 +230,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "L'ONU, l'Union européenne et plusieurs membres des BRICS+ créent un fonds alimenté notamment par les taxes sur les grandes fortunes et les activités fortement polluantes.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 27,
@@ -213,7 +239,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "Plusieurs démocraties rendent obligatoire la consultation d'assemblées citoyennes tirées au sort pour certaines grandes réformes environnementales.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 28,
@@ -221,7 +248,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "Le Programme des Nations unies pour l'environnement finance la restauration d'écosystèmes dégradés avec les populations locales et autochtones.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 29,
@@ -229,7 +257,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "Plusieurs États européens garantissent aux travailleurs un accès régulier à des formations financées par les entreprises et les pouvoirs publics.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Économie & Travail"
     },
     {
         "id": 30,
@@ -237,7 +266,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "L'Union astronomique internationale et le PNUE développent une cartographie publique des zones les plus touchées.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 31,
@@ -245,7 +275,8 @@
         "date": "2030",
         "lienImage": "",
         "desc": "Des écoles françaises et néerlandaises développent des potagers et des partenariats agricoles locaux pour alimenter leurs cantines.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 32,
@@ -253,7 +284,8 @@
         "date": "2031",
         "lienImage": "",
         "desc": "L'UE, la Chine, l'Inde, le Brésil et plusieurs pays africains mutualisent certaines technologies énergétiques et facilitent leur transfert vers les pays en développement.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Énergie"
     },
     {
         "id": 33,
@@ -261,7 +293,8 @@
         "date": "2031",
         "lienImage": "",
         "desc": "Des laboratoires universitaires développent, avec l'UNESCO, des modèles linguistiques ouverts capables de traduire en temps réel plusieurs centaines de langues.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 34,
@@ -269,7 +302,8 @@
         "date": "2031",
         "lienImage": "",
         "desc": "Les grandes métropoles doivent progressivement atteindre des objectifs minimaux de couverture végétale et de protection contre les canicules.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 35,
@@ -277,7 +311,8 @@
         "date": "2031",
         "lienImage": "",
         "desc": "L'OCDE et une coalition d'États établissent un registre destiné à identifier les véritables propriétaires de sociétés et à limiter l'évasion fiscale.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Économie & Travail"
     },
     {
         "id": 36,
@@ -285,7 +320,8 @@
         "date": "2031",
         "lienImage": "",
         "desc": "Les gestionnaires de réseaux européens et asiatiques déploient des systèmes automatisés permettant de mieux équilibrer production et consommation.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Énergie"
     },
     {
         "id": 37,
@@ -293,7 +329,8 @@
         "date": "2031",
         "lienImage": "",
         "desc": "L'ISO, l'ADEME et des communautés open source définissent des méthodes communes pour mesurer la consommation de ressources des logiciels.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Numérique & IA"
     },
     {
         "id": 38,
@@ -301,7 +338,8 @@
         "date": "2032",
         "lienImage": "",
         "desc": "L'OMS négocie avec les laboratoires pharmaceutiques des mécanismes de licences et de financement permettant de réduire le coût de traitements contre certaines maladies héréditaires.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Santé"
     },
     {
         "id": 39,
@@ -309,7 +347,8 @@
         "date": "2032",
         "lienImage": "",
         "desc": "L'Organisation internationale du travail accompagne le déploiement de robots dans les mines, les sites contaminés et les installations industrielles dangereuses.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Économie & Travail"
     },
     {
         "id": 40,
@@ -317,7 +356,8 @@
         "date": "2032",
         "lienImage": "",
         "desc": "L'UNESCO soutient des assistants pédagogiques publics et open source, utilisés en complément des enseignants.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Société & Éducation"
     },
     {
         "id": 41,
@@ -325,7 +365,8 @@
         "date": "2032",
         "lienImage": "",
         "desc": "Des laboratoires publics et des fabricants génériques mutualisent la production de médicaments afin de limiter les pénuries.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Santé"
     },
     {
         "id": 42,
@@ -333,7 +374,8 @@
         "date": "2032",
         "lienImage": "",
         "desc": "L'Organisation internationale du travail adopte une convention protégeant les salariés contre les sollicitations professionnelles abusives en dehors des horaires de travail.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Économie & Travail"
     },
     {
         "id": 43,
@@ -341,7 +383,8 @@
         "date": "2032",
         "lienImage": "",
         "desc": "Des collectivités allemandes et françaises installent des ateliers permettant aux citoyens de réparer leurs appareils à moindre coût.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 44,
@@ -349,7 +392,8 @@
         "date": "2033",
         "lienImage": "",
         "desc": "Plus de 150 États s'accordent sur l'élimination progressive de nombreux plastiques jetables et sur la responsabilité financière de leurs producteurs.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 45,
@@ -357,7 +401,8 @@
         "date": "2033",
         "lienImage": "",
         "desc": "Des industriels asiatiques, américains et européens adoptent des standards facilitant le remplacement et le recyclage des batteries.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Énergie"
     },
     {
         "id": 46,
@@ -365,7 +410,8 @@
         "date": "2033",
         "lienImage": "",
         "desc": "Les nouvelles normes de construction imposent des systèmes capables d'adapter le chauffage, la ventilation et l'éclairage à l'occupation réelle des bâtiments.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Énergie"
     },
     {
         "id": 47,
@@ -373,7 +419,8 @@
         "date": "2033",
         "lienImage": "",
         "desc": "Des collectivités et des habitants financent ensemble des installations renouvelables dont les bénéfices sont redistribués localement.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Énergie"
     },
     {
         "id": 48,
@@ -381,7 +428,8 @@
         "date": "2033",
         "lienImage": "",
         "desc": "L'UE oblige certaines grandes plateformes à permettre le transfert des données et la communication avec des services concurrents.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 49,
@@ -389,7 +437,8 @@
         "date": "2033",
         "lienImage": "",
         "desc": "L'Espagne et la Grèce testent de nouveaux matériaux permettant de réduire la température des rues pendant les canicules.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 50,
@@ -397,7 +446,8 @@
         "date": "2034",
         "lienImage": "",
         "desc": "Une collaboration entre des équipes d'ITER, d'universités et de laboratoires privés permet de maintenir des réactions de fusion performantes pendant des durées inédites.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Énergie"
     },
     {
         "id": 51,
@@ -405,7 +455,8 @@
         "date": "2034",
         "lienImage": "",
         "desc": "Le Japon, la Corée du Sud et plusieurs pays européens déploient des navettes autonomes dans des zones spécialement aménagées.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Mobilité"
     },
     {
         "id": 52,
@@ -413,7 +464,8 @@
         "date": "2034",
         "lienImage": "",
         "desc": "L'ONU finance des installations de traitement, de recyclage et de distribution de l'eau dans les régions confrontées au stress hydrique.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 53,
@@ -421,7 +473,8 @@
         "date": "2034",
         "lienImage": "",
         "desc": "Plusieurs gouvernements financent la réorganisation des villes afin de rapprocher les services essentiels des habitants.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Société & Éducation"
     },
     {
         "id": 54,
@@ -429,7 +482,8 @@
         "date": "2034",
         "lienImage": "",
         "desc": "L'UNESCO et plusieurs universités mettent en commun des millions de publications et de ressources éducatives librement accessibles.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Société & Éducation"
     },
     {
         "id": 55,
@@ -437,7 +491,8 @@
         "date": "2034",
         "lienImage": "",
         "desc": "Le Réseau mondial des semences libres lance un programme de conservation numérique du patrimoine génétique des plantes cultivées.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 56,
@@ -445,7 +500,8 @@
         "date": "2035",
         "lienImage": "",
         "desc": "L'Agence internationale de l'énergie annonce que le nucléaire, le solaire, l'éolien et l'hydroélectricité représentent désormais la majorité de l'électricité produite.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Énergie"
     },
     {
         "id": 57,
@@ -453,7 +509,8 @@
         "date": "2035",
         "lienImage": "",
         "desc": "L'Union européenne et plusieurs États partenaires mettent en œuvre des restrictions sur les nouvelles immatriculations, tout en privilégiant les transports collectifs.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Mobilité"
     },
     {
         "id": 58,
@@ -461,7 +518,8 @@
         "date": "2035",
         "lienImage": "",
         "desc": "Après plusieurs années d'expérimentation, des gouvernements et syndicats négocient une redistribution des gains de productivité liés à l'automatisation.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Économie & Travail"
     },
     {
         "id": 59,
@@ -469,7 +527,8 @@
         "date": "2035",
         "lienImage": "",
         "desc": "Des laboratoires spécialisés dans l'ARN messager obtiennent des résultats cliniques suffisamment solides pour élargir l'utilisation de ces traitements.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Santé"
     },
     {
         "id": 60,
@@ -477,7 +536,8 @@
         "date": "2035",
         "lienImage": "",
         "desc": "L'Union internationale des télécommunications coordonne des investissements terrestres et satellitaires pour connecter les populations isolées.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 61,
@@ -485,7 +545,8 @@
         "date": "2035",
         "lienImage": "",
         "desc": "Une coalition de pays producteurs et consommateurs impose la traçabilité des matières premières responsables de la destruction des forêts.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 62,
@@ -493,7 +554,8 @@
         "date": "2035",
         "lienImage": "",
         "desc": "L'ISO et l'Alliance mondiale pour l'énergie propre établissent une certification évaluant l'efficacité énergétique des modèles d'intelligence artificielle.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Numérique & IA"
     },
     {
         "id": 63,
@@ -501,7 +563,8 @@
         "date": "2036",
         "lienImage": "",
         "desc": "Plusieurs États instaurent une contribution sur les gains exceptionnels de productivité liés à l'IA et à la robotisation afin de financer les services publics et les reconversions.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Économie & Travail"
     },
     {
         "id": 64,
@@ -509,7 +572,8 @@
         "date": "2036",
         "lienImage": "",
         "desc": "Des industriels chinois, européens et américains commercialisent des batteries stationnaires moins coûteuses et utilisant davantage de matériaux abondants.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Énergie"
     },
     {
         "id": 65,
@@ -517,7 +581,8 @@
         "date": "2036",
         "lienImage": "",
         "desc": "Plusieurs pays achèvent des programmes de construction de réacteurs de nouvelle génération lancés durant les décennies précédentes.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Énergie"
     },
     {
         "id": 66,
@@ -525,7 +590,8 @@
         "date": "2036",
         "lienImage": "",
         "desc": "L'OMS accompagne l'intégration des consultations psychologiques aux systèmes publics de santé de nombreux pays.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Santé"
     },
     {
         "id": 67,
@@ -533,7 +599,8 @@
         "date": "2036",
         "lienImage": "",
         "desc": "Des consortiums médicaux développent des prothèses accessibles, réparables et mieux adaptées aux mouvements naturels.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Santé"
     },
     {
         "id": 68,
@@ -541,7 +608,8 @@
         "date": "2036",
         "lienImage": "",
         "desc": "Plusieurs municipalités européennes remplacent les panneaux publicitaires par des espaces artistiques, culturels et informatifs.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 69,
@@ -549,7 +617,8 @@
         "date": "2037",
         "lienImage": "",
         "desc": "Des mouvements populaires, des grèves générales et des mobilisations étudiantes entraînent la chute de plusieurs gouvernements autoritaires. Certaines transitions sont marquées par des affrontements et une forte instabilité.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 70,
@@ -557,7 +626,8 @@
         "date": "2037",
         "lienImage": "",
         "desc": "Plusieurs démocraties et États en transition mutualisent leurs moyens de lutte contre la corruption et accompagnent l'organisation d'élections libres.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 71,
@@ -565,7 +635,8 @@
         "date": "2037",
         "lienImage": "",
         "desc": "Une coalition européenne, soutenue par la CNIL et des associations de défense des libertés, protège davantage l'utilisation anonyme ou pseudonyme des services numériques lorsque l'identification n'est pas nécessaire.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 72,
@@ -573,7 +644,8 @@
         "date": "2037",
         "lienImage": "",
         "desc": "Sous l'effet des lois sur la réparabilité, plusieurs fabricants proposent des ordinateurs et smartphones conçus pour être utilisés pendant plus de dix ans.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 73,
@@ -581,7 +653,8 @@
         "date": "2037",
         "lienImage": "",
         "desc": "L'UNESCO coordonne la numérisation et la conservation distribuée du patrimoine culturel mondial.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 74,
@@ -589,7 +662,8 @@
         "date": "2037",
         "lienImage": "",
         "desc": "L'UNESCO expérimente un document numérique permettant de faire reconnaître des compétences acquises en dehors des parcours scolaires traditionnels.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 75,
@@ -597,7 +671,8 @@
         "date": "2038",
         "lienImage": "",
         "desc": "Des laboratoires européens, américains et asiatiques démontrent un avantage pratique dans certains calculs scientifiques spécialisés.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Science & Espace"
     },
     {
         "id": 76,
@@ -605,7 +680,8 @@
         "date": "2038",
         "lienImage": "",
         "desc": "Des consortiums pharmaceutiques publics et privés utilisent l'IA et les simulations moléculaires pour réduire les délais de découverte de certains traitements.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Santé"
     },
     {
         "id": 77,
@@ -613,7 +689,8 @@
         "date": "2038",
         "lienImage": "",
         "desc": "La NASA, l'ESA et leurs partenaires réalisent des missions habitées régulières dans le cadre de programmes scientifiques internationaux.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Science & Espace"
     },
     {
         "id": 78,
@@ -621,7 +698,8 @@
         "date": "2038",
         "lienImage": "",
         "desc": "Les agences spatiales internationales mutualisent leurs instruments de détection des astéroïdes potentiellement dangereux.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Science & Espace"
     },
     {
         "id": 79,
@@ -629,7 +707,8 @@
         "date": "2038",
         "lienImage": "",
         "desc": "L'Organisation météorologique mondiale relie les satellites et les systèmes nationaux d'alerte afin d'anticiper les catastrophes naturelles.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 80,
@@ -637,7 +716,8 @@
         "date": "2038",
         "lienImage": "",
         "desc": "Des chercheurs australiens utilisent des robots sous-marins pour faciliter la restauration de certaines zones de la Grande Barrière de corail.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 81,
@@ -645,7 +725,8 @@
         "date": "2039",
         "lienImage": "",
         "desc": "Une coalition internationale étend les réserves marines et renforce les sanctions contre la pêche illégale et la destruction des fonds marins.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 82,
@@ -653,7 +734,8 @@
         "date": "2039",
         "lienImage": "",
         "desc": "Sous la pression d'ONG environnementales et de communautés de pêcheurs, plusieurs États interdisent le chalutage de fond dans les écosystèmes les plus vulnérables.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 83,
@@ -661,7 +743,8 @@
         "date": "2039",
         "lienImage": "",
         "desc": "L'Organisation maritime internationale impose de nouvelles normes favorisant les carburants bas-carbone et l'assistance vélique.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Mobilité"
     },
     {
         "id": 84,
@@ -669,7 +752,8 @@
         "date": "2039",
         "lienImage": "",
         "desc": "L'ESA, le Japon et des entreprises spécialisées mettent en service des missions de retrait de satellites hors d'usage.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Science & Espace"
     },
     {
         "id": 85,
@@ -677,7 +761,8 @@
         "date": "2039",
         "lienImage": "",
         "desc": "Les industriels mettent en place un système international de traçabilité et d'échange des matières premières issues du recyclage.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 86,
@@ -685,7 +770,8 @@
         "date": "2039",
         "lienImage": "",
         "desc": "L'ESA et plusieurs agences spatiales encouragent la conception de satellites facilitant leur récupération ou leur élimination en fin de vie.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Science & Espace"
     },
     {
         "id": 87,
@@ -693,7 +779,8 @@
         "date": "2040",
         "lienImage": "",
         "desc": "L'ONU confirme que les transformations énergétiques, industrielles et agricoles ont permis une diminution historique des émissions annuelles.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Environnement"
     },
     {
         "id": 88,
@@ -701,7 +788,8 @@
         "date": "2040",
         "lienImage": "",
         "desc": "L'Organisation météorologique mondiale confirme un retour proche des niveaux de 1980 dans de nombreuses régions, grâce notamment au protocole de Montréal de 1987. Les régions polaires nécessitent encore du temps.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 89,
@@ -709,7 +797,8 @@
         "date": "2040",
         "lienImage": "",
         "desc": "Le Fonds mondial de transition climatique finance des réseaux électriques décentralisés et des installations renouvelables accessibles aux populations les plus pauvres.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Énergie"
     },
     {
         "id": 90,
@@ -717,7 +806,8 @@
         "date": "2040",
         "lienImage": "",
         "desc": "Les Nations unies adoptent un accord garantissant une protection juridique aux personnes contraintes de quitter durablement leur territoire à cause du dérèglement climatique.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 91,
@@ -725,7 +815,8 @@
         "date": "2040",
         "lienImage": "",
         "desc": "L'UICN et les associations de protection de la nature constatent le rétablissement de certaines populations animales grâce à la restauration de leurs habitats.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 92,
@@ -733,7 +824,8 @@
         "date": "2040",
         "lienImage": "",
         "desc": "Plusieurs États réorientent une partie des recettes fiscales issues de l'automatisation vers les enseignants, les soignants et les travailleurs sociaux.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Économie & Travail"
     },
     {
         "id": 93,
@@ -741,7 +833,8 @@
         "date": "2040",
         "lienImage": "",
         "desc": "Des municipalités européennes limitent l'éclairage artificiel dans certains quartiers afin de protéger les insectes et les animaux nocturnes.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 94,
@@ -749,7 +842,8 @@
         "date": "2041",
         "lienImage": "",
         "desc": "Un consortium international parvient à fournir régulièrement de l'électricité issue de la fusion nucléaire. L'installation reste coûteuse et expérimentale.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Énergie"
     },
     {
         "id": 95,
@@ -757,7 +851,8 @@
         "date": "2041",
         "lienImage": "",
         "desc": "La NASA, l'ESA et plusieurs partenaires internationaux établissent une infrastructure permettant des séjours scientifiques prolongés sur la Lune.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Science & Espace"
     },
     {
         "id": 96,
@@ -765,7 +860,8 @@
         "date": "2041",
         "lienImage": "",
         "desc": "Plusieurs États et universités mutualisent des brevets stratégiques concernant l'énergie, l'agriculture et la médecine.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Science & Espace"
     },
     {
         "id": 97,
@@ -773,7 +869,8 @@
         "date": "2041",
         "lienImage": "",
         "desc": "Israël, Singapour et plusieurs pays méditerranéens partagent leurs technologies de recyclage de l'eau avec les régions souffrant de sécheresses chroniques.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 98,
@@ -781,7 +878,8 @@
         "date": "2041",
         "lienImage": "",
         "desc": "Des agences spatiales envoient des robots autonomes capables de mener des recherches scientifiques prolongées.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Science & Espace"
     },
     {
         "id": 99,
@@ -789,7 +887,8 @@
         "date": "2041",
         "lienImage": "",
         "desc": "L'Organisation mondiale des technologies ouvertes centralise les inventions tombées dans le domaine public pour faciliter leur réutilisation.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Science & Espace"
     },
     {
         "id": 100,
@@ -797,7 +896,8 @@
         "date": "2042",
         "lienImage": "",
         "desc": "La FAO et le Programme alimentaire mondial annoncent une réduction historique de la sous-alimentation grâce aux investissements agricoles, aux systèmes de distribution et aux programmes de lutte contre la pauvreté. Des crises alimentaires locales subsistent.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Société & Éducation"
     },
     {
         "id": 101,
@@ -805,7 +905,8 @@
         "date": "2042",
         "lienImage": "",
         "desc": "L'OMS confirme l'interruption durable de la circulation des poliovirus sauvages grâce aux campagnes internationales de vaccination et de surveillance.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Santé"
     },
     {
         "id": 102,
@@ -813,7 +914,8 @@
         "date": "2042",
         "lienImage": "",
         "desc": "Plusieurs systèmes de santé financent des examens réguliers et des dispositifs de détection précoce afin d'intervenir avant l'apparition de complications graves.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Santé"
     },
     {
         "id": 103,
@@ -821,7 +923,8 @@
         "date": "2042",
         "lienImage": "",
         "desc": "L'OMS et des collectivités développent des espaces communautaires, des logements intergénérationnels et des services de proximité.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Société & Éducation"
     },
     {
         "id": 104,
@@ -829,7 +932,8 @@
         "date": "2042",
         "lienImage": "",
         "desc": "Des tests sanguins validés cliniquement permettent de détecter plus tôt certains cancers auparavant difficiles à identifier.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Santé"
     },
     {
         "id": 105,
@@ -837,7 +941,8 @@
         "date": "2042",
         "lienImage": "",
         "desc": "Des collectivités japonaises et françaises expérimentent des lieux de rencontre et d'entraide entre générations.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 106,
@@ -845,7 +950,8 @@
         "date": "2043",
         "lienImage": "",
         "desc": "Les principaux pays consommateurs s'engagent à fermer progressivement leurs dernières centrales à charbon dépourvues de dispositifs efficaces de réduction des émissions.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Énergie"
     },
     {
         "id": 107,
@@ -853,7 +959,8 @@
         "date": "2043",
         "lienImage": "",
         "desc": "Une coalition d'États applique aux activités les plus émettrices des restrictions publicitaires inspirées de celles concernant le tabac.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 108,
@@ -861,7 +968,8 @@
         "date": "2043",
         "lienImage": "",
         "desc": "Les recherches sur les cellules photovoltaïques tandem permettent une production électrique accrue sur des surfaces équivalentes.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Énergie"
     },
     {
         "id": 109,
@@ -869,7 +977,8 @@
         "date": "2043",
         "lienImage": "",
         "desc": "Plusieurs États imposent une étude de réhabilitation avant toute démolition importante, afin de limiter les déchets et la consommation de matériaux.",
-        "impact": 2
+        "impact": 2,
+        "theme": "Environnement"
     },
     {
         "id": 110,
@@ -877,7 +986,8 @@
         "date": "2043",
         "lienImage": "",
         "desc": "L'ONU et les associations de personnes handicapées élaborent des normes communes pour les infrastructures et les services numériques.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Société & Éducation"
     },
     {
         "id": 111,
@@ -885,7 +995,8 @@
         "date": "2043",
         "lienImage": "",
         "desc": "L'Organisation mondiale des technologies ouvertes évalue la durée du support, la compatibilité avec les anciens appareils et la consommation de ressources des logiciels.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Numérique & IA"
     },
     {
         "id": 112,
@@ -893,7 +1004,8 @@
         "date": "2044",
         "lienImage": "",
         "desc": "Le Programme des Nations unies pour l'environnement constate une amélioration de plusieurs indicateurs mondiaux grâce aux réserves naturelles, à la restauration des habitats et à la réduction de certaines pollutions.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Environnement"
     },
     {
         "id": 113,
@@ -901,7 +1013,8 @@
         "date": "2044",
         "lienImage": "",
         "desc": "Les programmes de prévention, de collecte et de substitution des plastiques permettent de diminuer fortement les nouveaux rejets dans les océans.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 114,
@@ -909,7 +1022,8 @@
         "date": "2044",
         "lienImage": "",
         "desc": "Plusieurs États africains, européens et sud-américains relient leurs réserves naturelles pour permettre la migration et la reproduction des espèces.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 115,
@@ -917,7 +1031,8 @@
         "date": "2044",
         "lienImage": "",
         "desc": "La FAO accompagne les agriculteurs dans l'adoption de méthodes biologiques, de systèmes de précision et de variétés plus résistantes.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 116,
@@ -925,7 +1040,8 @@
         "date": "2044",
         "lienImage": "",
         "desc": "Plusieurs États accordent un statut juridique particulier à des fleuves, des forêts et des zones naturelles afin de renforcer leur protection devant les tribunaux.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Environnement"
     },
     {
         "id": 117,
@@ -933,7 +1049,8 @@
         "date": "2044",
         "lienImage": "",
         "desc": "L'UICN et des universités enregistrent les sons des écosystèmes afin de suivre l'évolution des populations animales.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Environnement"
     },
     {
         "id": 118,
@@ -941,7 +1058,8 @@
         "date": "2045",
         "lienImage": "",
         "desc": "À l'occasion de son centenaire, les États membres adoptent une réforme améliorant la représentation des pays africains, asiatiques et sud-américains et encadrant davantage l'utilisation du droit de veto.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 119,
@@ -949,7 +1067,8 @@
         "date": "2045",
         "lienImage": "",
         "desc": "L'ONU, l'Union africaine, l'UE et plusieurs membres des BRICS+ mettent en place de nouveaux mécanismes de médiation et de reconstruction dans les régions touchées par des conflits.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 120,
@@ -957,7 +1076,8 @@
         "date": "2045",
         "lienImage": "",
         "desc": "Des négociations internationales aboutissent à des accords de paix, accompagnés de garanties de sécurité, de mécanismes de justice et de programmes de reconstruction.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 121,
@@ -965,7 +1085,8 @@
         "date": "2045",
         "lienImage": "",
         "desc": "Une coalition d'États établit une juridiction chargée de juger les destructions environnementales les plus graves relevant de sa compétence.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 122,
@@ -973,7 +1094,8 @@
         "date": "2045",
         "lienImage": "",
         "desc": "Les États signataires d'un nouvel accord international s'engagent à garantir progressivement l'accès à l'eau, à l'alimentation, à l'éducation, aux soins et à l'énergie.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Société & Éducation"
     },
     {
         "id": 123,
@@ -981,7 +1103,8 @@
         "date": "2045",
         "lienImage": "",
         "desc": "Des administrations utilisent des systèmes d'IA auditables pour expliquer les décisions politiques, les budgets et les conséquences des nouvelles lois.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 124,
@@ -989,7 +1112,8 @@
         "date": "2045",
         "lienImage": "",
         "desc": "L'UNESCO et les Nations unies rendent accessibles de nouveaux documents historiques numérisés retraçant un siècle de coopération internationale.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 125,
@@ -997,7 +1121,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "Un consortium scientifique et industriel international démontre qu'une centrale pilote pourrait atteindre un coût de production compétitif dans certaines conditions. La construction de nouvelles centrales est annoncée, bien que la généralisation reste à venir.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Énergie"
     },
     {
         "id": 126,
@@ -1005,7 +1130,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "Le GIEC confirme que les politiques énergétiques et environnementales ont considérablement réduit les émissions annuelles et amélioré les perspectives climatiques à long terme.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Environnement"
     },
     {
         "id": 127,
@@ -1013,7 +1139,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "L'Union internationale des télécommunications annonce que près de 99 % de la population mondiale dispose d'un accès au réseau.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Numérique & IA"
     },
     {
         "id": 128,
@@ -1021,7 +1148,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "La Banque mondiale constate une réduction historique de l'extrême pauvreté grâce aux programmes sociaux, à l'accès à l'énergie, à l'éducation et aux investissements internationaux.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Économie & Travail"
     },
     {
         "id": 129,
@@ -1029,7 +1157,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "L'OMS et l'UNICEF annoncent que les investissements réalisés depuis le Pacte mondial pour l'eau ont permis de fournir un accès sécurisé à l'immense majorité de la population mondiale.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Santé"
     },
     {
         "id": 130,
@@ -1037,7 +1166,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "L'Organisation internationale du travail constate que les politiques de scolarisation, de protection sociale et de contrôle des chaînes de production ont presque éliminé les formes les plus graves du travail des enfants.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Économie & Travail"
     },
     {
         "id": 131,
@@ -1045,7 +1175,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "Les avancées robotiques permettent de limiter l'exposition humaine aux travaux dangereux, tandis que les accords sociaux facilitent les reconversions professionnelles.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Économie & Travail"
     },
     {
         "id": 132,
@@ -1053,7 +1184,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "L'OMS attribue cette progression à la médecine préventive, à l'amélioration de l'alimentation, à la réduction de la pollution et à l'accès aux soins.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Santé"
     },
     {
         "id": 133,
@@ -1061,7 +1193,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "L'abandon progressif des combustibles fossiles, la diminution du trafic automobile et la végétalisation améliorent la qualité de l'air dans les grandes métropoles.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 134,
@@ -1069,7 +1202,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "L'Assemblée générale des Nations unies adopte une déclaration reconnaissant la responsabilité des sociétés actuelles envers les personnes qui naîtront dans les décennies et les siècles suivants.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 135,
@@ -1077,7 +1211,8 @@
         "date": "2046",
         "lienImage": "",
         "desc": "Les Archives numériques de l'humanité collectent des témoignages de citoyens du monde entier destinés aux générations de 2100.",
-        "impact": 1
+        "impact": 1,
+        "theme": "Société & Éducation"
     },
     {
         "id": 136,
@@ -1085,7 +1220,8 @@
         "date": "2006",
         "lienImage": "",
         "desc": "Le lancement de Twitter et le rachat de YouTube démocratisent la diffusion instantanée d'information par les citoyens, tandis que le rapport Stern installe durablement le climat au cœur des calculs économiques mondiaux.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Numérique & IA"
     },
     {
         "id": 137,
@@ -1093,7 +1229,8 @@
         "date": "2007",
         "lienImage": "",
         "desc": "L'arrivée de l'iPhone et d'Android amorce la généralisation du smartphone et de l'accès permanent à Internet ; parallèlement, le rapport du GIEC ancre la responsabilité humaine du réchauffement dans les politiques publiques.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 138,
@@ -1101,7 +1238,8 @@
         "date": "2008",
         "lienImage": "",
         "desc": "La faillite de Lehman Brothers provoque une crise économique mondiale durable, renforçant le rôle interventionniste des banques centrales et des États, tout en faisant naître l'économie des applications mobiles et l'idée des cryptomonnaies (livre blanc du Bitcoin).",
-        "impact": 3
+        "impact": 3,
+        "theme": "Économie & Travail"
     },
     {
         "id": 139,
@@ -1109,7 +1247,8 @@
         "date": "2009",
         "lienImage": "",
         "desc": "La mise en route du réseau Bitcoin et le déploiement des premiers réseaux 4G LTE posent les bases des échanges numériques sans intermédiaire et de la consommation vidéo mobile de masse.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 140,
@@ -1117,7 +1256,8 @@
         "date": "2010",
         "lienImage": "",
         "desc": "Les révélations de WikiLeaks bouleversent les pratiques diplomatiques et la sécurité de l'information, tandis que la montée du cloud computing et des réseaux sociaux transforme l'organisation numérique des entreprises et des sociétés.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 141,
@@ -1125,7 +1265,8 @@
         "date": "2011",
         "lienImage": "",
         "desc": "Les révolutions du Printemps arabe ouvrent une décennie de conflits prolongés (notamment en Syrie et en Libye) et de crises migratoires, tandis que la catastrophe de Fukushima pousse plusieurs pays à revoir leurs politiques énergétiques.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 142,
@@ -1133,7 +1274,8 @@
         "date": "2012",
         "lienImage": "",
         "desc": "L'arrivée au pouvoir de Xi Jinping en Chine et le retour de Vladimir Poutine en Russie amorcent un monde plus compétitif et souverainiste, pendant que la découverte du boson de Higgs ouvre une nouvelle étape en physique fondamentale.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 143,
@@ -1141,7 +1283,8 @@
         "date": "2013",
         "lienImage": "",
         "desc": "Les révélations d'Edward Snowden entraînent une généralisation du chiffrement sur Internet et l'émergence de lois strictes sur la protection des données personnelles et la souveraineté numérique.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Numérique & IA"
     },
     {
         "id": 144,
@@ -1149,7 +1292,8 @@
         "date": "2014",
         "lienImage": "",
         "desc": "L'annexion de la Crimée et le conflit dans le Donbass brisent l'architecture de sécurité européenne, relançant les sanctions économiques et le réarmement progressif des États.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 145,
@@ -1157,7 +1301,8 @@
         "date": "2015",
         "lienImage": "",
         "desc": "L'Accord de Paris (COP21) devient la référence diplomatique mondiale pour la décarbonation, tandis que la crise migratoire européenne et la vague d'attentats transforment durablement les politiques frontalières et sécuritaires.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 146,
@@ -1165,7 +1310,8 @@
         "date": "2016",
         "lienImage": "",
         "desc": "Le Brexit et l'élection de Donald Trump remettent en cause le libre-échange et le multilatéralisme traditionnel, alors que la victoire d'Alpha GO illustre le potentiel stratégique de l'apprentissage profond (Deep Learning).",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 147,
@@ -1173,7 +1319,8 @@
         "date": "2017",
         "lienImage": "",
         "desc": "Le mouvement #MeToo redéfinit durablement les rapports sociaux, professionnels et juridiques face aux violences sexistes, tandis que la flambée des cryptomonnaies attire l'attention des régulateurs financiers mondiaux.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Société & Éducation"
     },
     {
         "id": 148,
@@ -1181,7 +1328,8 @@
         "date": "2018",
         "lienImage": "",
         "desc": "La guerre commerciale entre les États-Unis et la Chine fragilise la mondialisation industrielle, pendant que les progrès de l'outil CRISPR accélèrent la recherche biomédicale et les débats éthiques sur le génome.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Économie & Travail"
     },
     {
         "id": 149,
@@ -1189,7 +1337,8 @@
         "date": "2019",
         "lienImage": "",
         "desc": "Les grèves pour le climat et les mouvements citoyens sur plusieurs continents placent la justice sociale et environnementale au premier plan de l'agenda politique.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 150,
@@ -1197,7 +1346,8 @@
         "date": "2020",
         "lienImage": "",
         "desc": "La pandémie de Covid-19 ancre durablement le travail hybride, le commerce en ligne et les plans de relance publics massifs, tout en révélant la dépendance industrielle des États.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Santé"
     },
     {
         "id": 151,
@@ -1205,7 +1355,8 @@
         "date": "2021",
         "lienImage": "",
         "desc": "Les campagnes de vaccination permettent la réouverture progressive des économies mais creusent les inégalités Nord-Sud, tandis que le retrait d'Afghanistan symbolise la fin d'une ère d'interventions militaires occidentales.",
-        "impact": 3
+        "impact": 3,
+        "theme": "Santé"
     },
     {
         "id": 152,
@@ -1213,7 +1364,8 @@
         "date": "2022",
         "lienImage": "",
         "desc": "L'invasion de l'Ukraine par la Russie déclenche une crise énergétique mondiale, accélère la transition vers d'autres fournisseurs et relance l'inflation et les budgets de défense en Europe.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Politique & Géopolitique"
     },
     {
         "id": 153,
@@ -1221,7 +1373,8 @@
         "date": "2023",
         "lienImage": "",
         "desc": "La démocratisation des grands modèles de langage transforme la productivité, l'éducation, la création numérique et impose les premières régulations mondiales sur l'intelligence artificielle.",
-        "impact": 5
+        "impact": 5,
+        "theme": "Numérique & IA"
     },
     {
         "id": 154,
@@ -1229,7 +1382,8 @@
         "date": "2024",
         "lienImage": "",
         "desc": "Le dépassement symbolique des +1,5 °C sur une année calendaire intensifie les coûts d'adaptation climatique, tandis qu'une année électorale mondiale historique redessine les équilibres politiques dans de nombreuses démocraties.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Environnement"
     },
     {
         "id": 155,
@@ -1237,7 +1391,8 @@
         "date": "2025",
         "lienImage": "",
         "desc": "La multiplication des barrières douanières et des alliances bilatérales rebat les cartes des échanges mondiaux, pendant que l'explosion des centres de données fait de l'accès à l'électricité et aux semi-conducteurs un enjeu géostratégique majeur.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Économie & Travail"
     },
     {
         "id": 156,
@@ -1245,6 +1400,7 @@
         "date": "2026",
         "lienImage": "",
         "desc": "La multiplication d'accords commerciaux régionaux (comme entre l'Inde et l'UE), les recompositions diplomatiques et le retour des vols habités vers l'espace lointain (programme Artémis) confirment un monde moins unipolaire et plus compétitif sur les plans technologique et stratégique.",
-        "impact": 4
+        "impact": 4,
+        "theme": "Politique & Géopolitique"
     }
 ]
