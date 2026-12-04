@@ -13,6 +13,9 @@ const IMPACT_MAX = 5;
 const ETOILE_PLEINE = "★";
 const ETOILE_VIDE = "☆";
 
+// Année sur laquelle la page s'ouvre automatiquement (l'« actualité » du musée)
+const ANNEE_ARRIVEE = "2026";
+
 /**
  * Construit la note sous forme d'étoiles (ex. ★★★☆☆ pour un impact de 3/5).
  * @param {number} impact Note de 1 à 5.
@@ -90,6 +93,32 @@ function afficherMessage(conteneur, texte) {
 }
 
 /**
+ * Fait défiler la page jusqu'à une entrée de l'année d'arrivée (2026),
+ * afin que le visiteur commence sa visite à l'« actualité » du musée.
+ * @param {HTMLElement[]} entrees Cartes correspondant à l'année d'arrivée.
+ */
+function ouvrirSurAnnee(entrees) {
+    if (!entrees.length) {
+        return;
+    }
+
+    // « une des entrées » : tirage au sort si l'année en compte plusieurs.
+    const cible = entrees[Math.floor(Math.random() * entrees.length)];
+
+    const defiler = function () {
+        cible.scrollIntoView({ behavior: "smooth", block: "center" });
+    };
+
+    // On attend la fin du chargement (les images changent la hauteur des cartes)
+    // pour ne pas atterrir à côté de la carte visée.
+    if (document.readyState === "complete" || typeof window === "undefined") {
+        defiler();
+    } else {
+        window.addEventListener("load", defiler, { once: true });
+    }
+}
+
+/**
  * Récupère les événements du JSON et les injecte dans le <main>.
  */
 async function chargerChronologie() {
@@ -115,9 +144,17 @@ async function chargerChronologie() {
             carte.remove();
         });
 
+        const entreesArrivee = [];
         trierEvenements(evenements).forEach(function (evenement, index) {
-            conteneur.appendChild(creerCarte(evenement, index));
+            const carte = creerCarte(evenement, index);
+            if (evenement.date === ANNEE_ARRIVEE) {
+                entreesArrivee.push(carte);
+            }
+            conteneur.appendChild(carte);
         });
+
+        // Arrivée directe sur l'actualité (2026) plutôt qu'en haut de la frise.
+        ouvrirSurAnnee(entreesArrivee);
     } catch (erreur) {
         console.error("Impossible de charger la chronologie :", erreur);
         afficherMessage(
