@@ -12,9 +12,9 @@ const IMAGE_PAR_DEFAUT = "assets/images/cards/placeholder.webp";
 const IMPACT_MAX = 5;
 const ETOILE_PLEINE = "★";
 const ETOILE_VIDE = "☆";
-
-// Année sur laquelle la page s'ouvre automatiquement (l'« actualité » du musée)
-const ANNEE_ARRIVEE = "2026";
+const ANNEE_PIVOT_FUTUR = 2027;
+const ID_ANCRE_AUJOURDHUI = "aujourdhui";
+const LIBELLE_ANCRE_AUJOURDHUI = "Aujourd'hui";
 
 /**
  * Construit la note sous forme d'étoiles (ex. ★★★☆☆ pour un impact de 3/5).
@@ -68,16 +68,97 @@ function creerCarte(evenement, index) {
 }
 
 /**
+ * Extrait l'année d'une date (nombre, chaîne « AAAA », « JJ-MM-AAAA », etc.).
+ * @param {string|number} date
+ * @returns {number}
+ */
+function extraireAnnee(date) {
+    if (typeof date === "number" && Number.isFinite(date)) {
+        return Math.trunc(date);
+    }
+    const texte = String(date || "");
+    const matchAnnee4 = texte.match(/(?:^|\D)(-?\d{4})(?:\D|$)/);
+    if (matchAnnee4) {
+        return parseInt(matchAnnee4[1], 10);
+    }
+    return parseInt(texte, 10) || 0;
+}
+
+/**
  * Trie les événements par année croissante puis par identifiant.
- * @param {Array<{date: string, id: number}>} evenements
+ * @param {Array<{date: string|number, id: number}>} evenements
  * @returns {Array}
  */
 function trierEvenements(evenements) {
     return evenements.slice().sort(function (a, b) {
-        const anneeA = parseInt(a.date, 10) || 0;
-        const anneeB = parseInt(b.date, 10) || 0;
+        const anneeA = extraireAnnee(a.date);
+        const anneeB = extraireAnnee(b.date);
         return anneeA - anneeB || a.id - b.id;
     });
+}
+
+/**
+ * Crée l'ancre visible marquant « Aujourd'hui » entre 2026 et 2027 sur la frise.
+ * @returns {HTMLElement}
+ */
+function creerAncreAujourdhui() {
+    const ancre = document.createElement("div");
+    ancre.id = ID_ANCRE_AUJOURDHUI;
+    ancre.className = "ancre-aujourdhui";
+    ancre.setAttribute("role", "separator");
+    ancre.setAttribute("aria-label", LIBELLE_ANCRE_AUJOURDHUI);
+
+    const libelle = document.createElement("span");
+    libelle.textContent = LIBELLE_ANCRE_AUJOURDHUI;
+    ancre.appendChild(libelle);
+
+    return ancre;
+}
+
+/**
+ * Fait défiler la page pour placer l'ancre au milieu de la zone visible.
+ * @param {HTMLElement} ancre
+ */
+function centrerSurAncre(ancre) {
+    if (window.location.hash && window.location.hash !== "#" + ID_ANCRE_AUJOURDHUI) {
+        return;
+    }
+    if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+    }
+
+    let utilisateurAInteragi = false;
+    const marquerInteraction = function () {
+        utilisateurAInteragi = true;
+    };
+    ["wheel", "touchstart", "pointerdown", "keydown"].forEach(function (typeEvenement) {
+        window.addEventListener(typeEvenement, marquerInteraction, {
+            once: true,
+            passive: true,
+        });
+    });
+
+    const positionner = function () {
+        if (utilisateurAInteragi) {
+            return;
+        }
+        const rect = ancre.getBoundingClientRect();
+        const header = document.querySelector("header");
+        const hautHeader = header ? header.offsetHeight : 0;
+        const hauteurVisible = window.innerHeight - hautHeader;
+        const cibleY =
+            window.scrollY +
+            rect.top -
+            hautHeader -
+            (hauteurVisible - rect.height) / 2;
+
+        window.scrollTo(0, Math.max(0, cibleY));
+    };
+
+    requestAnimationFrame(positionner);
+    if (document.readyState !== "complete") {
+        window.addEventListener("load", positionner, { once: true });
+    }
 }
 
 /**
@@ -139,28 +220,33 @@ async function chargerChronologie() {
             throw new Error("Le fichier JSON ne contient pas un tableau.");
         }
 
-        // On retire les cartes statiques de la maquette avant d'insérer les vraies données.
-        conteneur.querySelectorAll("article").forEach(function (carte) {
-            carte.remove();
+        // On retire les cartes statiques de la maquette et une éventuelle ancre précédente.
+        conteneur.querySelectorAll("article, .ancre-aujourdhui").forEach(function (element) {
+            element.remove();
         });
 
-        const entreesArrivee = [];
+        const ancre = creerAncreAujourdhui();
+        let ancreInseree = false;
+
         trierEvenements(evenements).forEach(function (evenement, index) {
-            const carte = creerCarte(evenement, index);
-            if (evenement.date === ANNEE_ARRIVEE) {
-                entreesArrivee.push(carte);
+            if (!ancreInseree && extraireAnnee(evenement.date) >= ANNEE_PIVOT_FUTUR) {
+                conteneur.appendChild(ancre);
+                ancreInseree = true;
             }
-            conteneur.appendChild(carte);
+            conteneur.appendChild(creerCarte(evenement, index));
         });
 
-        // Arrivée directe sur l'actualité (2026) plutôt qu'en haut de la frise.
-        ouvrirSurAnnee(entreesArrivee);
+        if (!ancreInseree) {
+            conteneur.appendChild(ancre);
+        }
+
+        centrerSurAncre(ancre);
     } catch (erreur) {
         console.error("Impossible de charger la chronologie :", erreur);
         afficherMessage(
             conteneur,
             "Impossible de charger les événements. Ouvrez le site via un serveur HTTP " +
-                "(par exemple « python3 -m http.server ») puis rechargez la page."
+            "(par exemple « python3 -m http.server ») puis rechargez la page."
         );
     }
 }

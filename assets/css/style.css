@@ -30,7 +30,8 @@ h2 {
 main {
     --timeline-color: #05e5f0;
     --timeline-width: 0.4dvh;
-    --timeline-offset: 5dvh; /* espace entre l'axe et les cartes */
+    --timeline-offset: 5dvh;
+    /* espace entre l'axe et les cartes */
     --card-width: min(32dvh, 38%);
 
     position: relative;
@@ -89,7 +90,7 @@ article::before {
     height: 1.6dvh;
     border-radius: 50%;
     box-shadow: 0 0 1.2dvh var(--timeline-color);
-} 
+}
 
 article::after {
     width: var(--timeline-offset);
@@ -128,13 +129,53 @@ article::after {
     transform: translateY(-50%);
 }
 
-article > img {
+article>img {
+    display: block;
     width: 100%;
+    height: auto;
     border-top-left-radius: 2dvh;
     border-top-right-radius: 2dvh;
 }
 
-article > p {
+/* Ancre temporelle marquant le présent entre 2026 et 2027 */
+.ancre-aujourdhui {
+    position: relative;
+    z-index: 1;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: min(74dvh, 86%);
+    margin: 3.5dvh 0;
+    scroll-margin-top: 10dvh;
+}
+
+.ancre-aujourdhui::before,
+.ancre-aujourdhui::after {
+    content: "";
+    flex: 1;
+    height: 0.2dvh;
+    background: linear-gradient(to right, transparent, #ff8c00);
+}
+
+.ancre-aujourdhui::after {
+    background: linear-gradient(to left, transparent, #ff8c00);
+}
+
+.ancre-aujourdhui span {
+    padding: 0.8dvh 2.2dvh;
+    border: 0.25dvh solid #ff8c00;
+    border-radius: 999px;
+    background-color: #08005e;
+    color: #ff8c00;
+    font-size: 2.2dvh;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    box-shadow: 0 0 1.8dvh #ff8c0080;
+    white-space: nowrap;
+}
+
+article>p {
     margin: 0;
 }
 
