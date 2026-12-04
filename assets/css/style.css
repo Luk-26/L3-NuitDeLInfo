@@ -65,6 +65,24 @@ header {
     }
 }
 
+/* Pied de page flottant, ancré dans l'angle inférieur gauche de l'écran */
+.footer-flottant {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 15;
+    height: 15dvh;
+    pointer-events: none; /* décoratif : ne bloque pas les clics sur la frise */
+}
+
+.footer-flottant img {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: 100vw;
+    border-top-right-radius: 2dvh;
+}
+
 h1 {
     font-size: 5dvh;
     margin: 1dvh;
