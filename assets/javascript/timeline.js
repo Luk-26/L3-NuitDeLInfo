@@ -9,6 +9,8 @@
 // Chemins et constantes du rendu
 const CHEMIN_EVENEMENTS = "database/database.json";
 const IMAGE_PAR_DEFAUT = "assets/images/cards/placeholder.webp";
+const IMAGE_PAR_DEFAUT_LARGEUR = 899;
+const IMAGE_PAR_DEFAUT_HAUTEUR = 599;
 const IMPACT_MAX = 5;
 const ETOILE_PLEINE = "★";
 const ETOILE_VIDE = "☆";
@@ -41,6 +43,10 @@ function creerCarte(evenement, index) {
     image.alt = evenement.nom;
     image.loading = "lazy";
     image.decoding = "async";
+    if (!evenement.lienImage) {
+        image.width = IMAGE_PAR_DEFAUT_LARGEUR;
+        image.height = IMAGE_PAR_DEFAUT_HAUTEUR;
+    }
     carte.appendChild(image);
 
     const titre = document.createElement("h2");
@@ -171,32 +177,6 @@ function afficherMessage(conteneur, texte) {
     message.className = "message";
     message.textContent = texte;
     conteneur.appendChild(message);
-}
-
-/**
- * Fait défiler la page jusqu'à une entrée de l'année d'arrivée (2026),
- * afin que le visiteur commence sa visite à l'« actualité » du musée.
- * @param {HTMLElement[]} entrees Cartes correspondant à l'année d'arrivée.
- */
-function ouvrirSurAnnee(entrees) {
-    if (!entrees.length) {
-        return;
-    }
-
-    // « une des entrées » : tirage au sort si l'année en compte plusieurs.
-    const cible = entrees[Math.floor(Math.random() * entrees.length)];
-
-    const defiler = function () {
-        cible.scrollIntoView({ behavior: "smooth", block: "center" });
-    };
-
-    // On attend la fin du chargement (les images changent la hauteur des cartes)
-    // pour ne pas atterrir à côté de la carte visée.
-    if (document.readyState === "complete" || typeof window === "undefined") {
-        defiler();
-    } else {
-        window.addEventListener("load", defiler, { once: true });
-    }
 }
 
 /**
