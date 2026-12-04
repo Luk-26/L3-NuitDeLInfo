@@ -1,5 +1,5 @@
 body {
-    background: linear-gradient(#1100ff, #000000);
+    background: linear-gradient(#0e00cb, #000000);
     color: #ff8c00;
     margin: 0;
     text-align: center;
@@ -298,4 +298,57 @@ article>p {
         --timeline-offset: 2dvh;
         --card-width: 36%;
     }
+}
+
+/* --- Barres de défilement : piste totalement transparente, curseur orange translucide --- */
+
+/* Fond sombre sous la page : une zone transparente montre le fond du site, jamais du blanc */
+html {
+    background-color: #070044;
+}
+
+/* Thème sombre par défaut : évite tout liseré blanc résiduel autour des barres */
+:root {
+    color-scheme: dark;
+}
+
+/* Firefox : propriétés standard (les pseudo-éléments -webkit- n'y existent pas) */
+@supports (-moz-appearance: none) {
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(255, 140, 0, 0.55) transparent;
+    }
+}
+
+/* Chromium / WebKit / Safari */
+*::-webkit-scrollbar {
+    width: 0.8rem;
+    height: 0.8rem;
+    background-color: transparent; /* le rail entier, pas seulement la piste */
+}
+
+*::-webkit-scrollbar-track,
+*::-webkit-scrollbar-track-piece {
+    background-color: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 140, 0, 0.55);
+    border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 140, 0, 0.8);
+}
+
+*::-webkit-scrollbar-thumb:active {
+    background-color: rgba(255, 140, 0, 0.95);
+}
+
+*::-webkit-scrollbar-button {
+    display: none; /* flèches natives, blanches sur thème clair */
+}
+
+*::-webkit-scrollbar-corner {
+    background-color: transparent;
 }
