@@ -1,38 +1,56 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <title>Musée de l'Humanité</title>
+    <link rel="stylesheet" href="../css/booster.css">
+    <title>Boosters — Musée de l'Humanité</title>
 </head>
+
 <body>
-    <header> 
+    <header>
         <h1>Musée de l'Humanité</h1>
+        <p class="sous-titre">Collection · Boosters</p>
+        <nav aria-label="Navigation">
+            <a href="../../index.html">← Retour à la chronologie</a>
+        </nav>
     </header>
+
     <main>
-        <article class=left>
-            <img src="assets/images/cards/placeholder.webp">
-            <h2>Placeholder event</h2>
-            <p><em>31 mai 2007</em></p>
-            <p class="description">Je suis une <strong>description</strong>. Par exemple, je peux dire qu'adridrou est né à cette date-ci.</p>
-            <p>★★★☆☆</p>
-        </article>
-        <article class=right>
-            <img src="assets/images/cards/placeholder.webp">
-            <h2>Placeholder event</h2>
-            <p><em>12 novembre 2007</em></p>
-            <p class="description">Je suis une <strong>description</strong>. Par exemple, je peux dire qu'adridrou est né à cette date-ci.</p>
-            <p>★★★☆☆</p>
-        </article>
-        <article class=left>
-            <img src="assets/images/cards/placeholder.webp">
-            <h2>Placeholder event</h2>
-            <p><em>31 mai 2008</em></p>
-            <p class="description">Je suis une <strong>description</strong>. Par exemple, je peux dire qu'adridrou est né à cette date-ci.</p>
-            <p>★★★☆☆</p>
-        </article>
+        <section class="panneau" aria-labelledby="titre-ouverture">
+            <h2 id="titre-ouverture">Ouvrir un booster</h2>
+            <p class="intro">
+                Chaque booster contient <strong>5 cartes</strong> tirées au hasard.
+                La rareté dépend du niveau d'impact de l'événement : 1 = commune, 5 = légendaire.
+                Plus un événement a marqué l'histoire, plus sa carte est rare.
+            </p>
+            <div class="boutons">
+                <button id="ouvrir" type="button" disabled>Ouvrir un booster</button>
+                <button id="reinitialiser" type="button" class="secondaire">Réinitialiser</button>
+            </div>
+            <p class="compteur" id="compteur">Boosters ouverts : 0</p>
+        </section>
+
+        <section class="resultat" aria-labelledby="titre-resultat">
+            <h2 id="titre-resultat" class="visuellement-cache">Cartes révélées</h2>
+            <p class="vide" id="vide">Ouvre un booster pour révéler ses cartes.</p>
+            <div class="grille" id="grille" aria-live="polite"></div>
+        </section>
+
+        <section class="legende" aria-labelledby="titre-legende">
+            <h2 id="titre-legende">Raretés et butin</h2>
+            <ul id="liste-raretes"></ul>
+        </section>
+
+        <section class="inventaire" aria-labelledby="titre-inventaire">
+            <h2 id="titre-inventaire">Inventaire</h2>
+            <p class="inventaire-resume" id="inventaire-resume">Aucune carte obtenue pour l'instant.</p>
+            <ul class="liste-inventaire" id="inventaire"></ul>
+        </section>
     </main>
-    
+
+    <script src="../javascript/booster.js" defer></script>
 </body>
+
 </html>

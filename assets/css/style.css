@@ -17,6 +17,54 @@ header {
     border-bottom: 0.3dvh solid #464646;
 }
 
+/* Lien flottant vers le TCG : ancré en haut à droite, à distance des bords */
+.gacha_button {
+    position: fixed;
+    top: 2dvh;
+    right: 2dvh;
+    z-index: 20;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 5dvh;
+    padding: 0 2dvh;
+    border: 0.25dvh solid #05e5f0;
+    border-radius: 999px;
+    background-color: #050038d9;
+    color: #ff8c00;
+    font-size: 1.8dvh;
+    font-weight: bold;
+    line-height: 1;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 0 1.2dvh #05e5f060;
+    transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s, transform 0.15s;
+}
+
+.gacha_button:hover,
+.gacha_button:focus-visible {
+    border-color: #ff8c00;
+    background-color: #061cc580;
+    box-shadow: 0 0 1.6dvh #05e5f0a0;
+    transform: translateY(-0.2dvh);
+}
+
+.gacha_button:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+    .gacha_button {
+        top: 1dvh;
+        right: 1dvh;
+        height: 4dvh;
+        padding: 0 1.2dvh;
+        font-size: 1.6dvh;
+    }
+}
+
 h1 {
     font-size: 5dvh;
     margin: 1dvh;
