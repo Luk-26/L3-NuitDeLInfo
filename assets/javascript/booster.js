@@ -164,6 +164,21 @@ function composerBooster() {
 }
 
 /**
+ * Adapte un chemin d'image défini depuis la racine du projet pour la page assets/html/booster.html.
+ * @param {string} lien
+ * @returns {string}
+ */
+function resoudreLienImage(lien) {
+    if (!lien) {
+        return IMAGE_PAR_DEFAUT;
+    }
+    if (lien.indexOf("assets/") === 0) {
+        return "../" + lien.slice("assets/".length);
+    }
+    return lien;
+}
+
+/**
  * Crée la carte HTML d'un événement.
  * @param {{nom: string, date: string|number, lienImage: string, desc: string, impact: number, theme?: string}} evenement
  * @param {number} position Position dans le booster (délai d'animation).
@@ -196,7 +211,7 @@ function creerCarte(evenement, position) {
     carte.appendChild(entete);
 
     const image = document.createElement("img");
-    image.src = evenement.lienImage || IMAGE_PAR_DEFAUT;
+    image.src = resoudreLienImage(evenement.lienImage);
     image.alt = evenement.nom;
     image.loading = "lazy";
     image.decoding = "async";
