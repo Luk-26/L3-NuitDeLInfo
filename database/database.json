@@ -1,0 +1,1082 @@
+[
+    {
+        "id": 1,
+        "nom": "Début de la prise de conscience climatique mondiale",
+        "date": "2027",
+        "lienImage": "",
+        "desc": "Dès janvier, une succession de catastrophes climatiques et un rapport conjoint du GIEC et de l'ONU provoquent une mobilisation internationale sans précédent. Greenpeace et plusieurs milliers d'associations organisent des manifestations coordonnées.",
+        "impact": 5
+    },
+    {
+        "id": 2,
+        "nom": "Création de l'Alliance pour les générations futures (AGF)",
+        "date": "2027",
+        "lienImage": "",
+        "desc": "Une coalition internationale de scientifiques, d'étudiants, d'ONG et de citoyens se constitue pour défendre les intérêts des générations futures auprès des gouvernements.",
+        "impact": 1
+    },
+    {
+        "id": 3,
+        "nom": "Adoption du plan européen de mobilité durable",
+        "date": "2027",
+        "lienImage": "",
+        "desc": "L'Union européenne débloque des investissements massifs dans les transports collectifs, les pistes cyclables et les infrastructures ferroviaires afin de réduire l'utilisation des véhicules individuels.",
+        "impact": 3
+    },
+    {
+        "id": 4,
+        "nom": "Création d'un indice de réparabilité international",
+        "date": "2027",
+        "lienImage": "",
+        "desc": "Inspirée du modèle français, l'ONU, avec le soutien de l'UE, propose une norme commune permettant aux consommateurs d'évaluer la durée de vie et la réparabilité des produits.",
+        "impact": 1
+    },
+    {
+        "id": 5,
+        "nom": "Développement de l'éducation climatique",
+        "date": "2027",
+        "lienImage": "",
+        "desc": "L'UNESCO accompagne une quarantaine de pays dans l'intégration obligatoire des enjeux environnementaux et énergétiques aux programmes scolaires.",
+        "impact": 2
+    },
+    {
+        "id": 6,
+        "nom": "Création de la Journée mondiale des générations futures",
+        "date": "2027",
+        "lienImage": "",
+        "desc": "L'UNESCO, à l'initiative de l'AGF, instaure une journée annuelle consacrée aux conséquences à long terme des décisions humaines.",
+        "impact": 1
+    },
+    {
+        "id": 7,
+        "nom": "Premières rues scolaires permanentes",
+        "date": "2027",
+        "lienImage": "",
+        "desc": "Plusieurs municipalités françaises et belges interdisent la circulation automobile devant certaines écoles afin de réduire la pollution et les accidents.",
+        "impact": 1
+    },
+    {
+        "id": 8,
+        "nom": "Interdiction progressive des jets privés en Europe",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "Sous la pression de Greenpeace et de l'Alliance pour les générations futures, le Parlement européen interdit progressivement les vols privés de convenance, avec des exceptions médicales et de sécurité.",
+        "impact": 3
+    },
+    {
+        "id": 9,
+        "nom": "Accord de Lyon sur la mobilité collective",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "La France, l'Allemagne, l'Espagne et plusieurs autres États européens s'engagent à réduire de moitié les déplacements urbains en voiture individuelle d'ici 2040.",
+        "impact": 3
+    },
+    {
+        "id": 10,
+        "nom": "Expérimentation de la gratuité des transports publics",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "Plusieurs métropoles européennes, asiatiques et sud-américaines financent la gratuité des transports par des taxes sur les véhicules lourds et les parkings privés.",
+        "impact": 2
+    },
+    {
+        "id": 11,
+        "nom": "Charte internationale des droits numériques",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "La CNIL et ses homologues européens participent à l'élaboration d'une charte renforçant le contrôle des citoyens sur leurs données personnelles.",
+        "impact": 3
+    },
+    {
+        "id": 12,
+        "nom": "Généralisation des assistants numériques personnels",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "Des entreprises technologiques et des organismes publics développent des assistants IA capables de faciliter l'apprentissage, les démarches administratives et l'accès aux droits.",
+        "impact": 3
+    },
+    {
+        "id": 13,
+        "nom": "Création du réseau mondial des semences libres",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "La FAO, des universités et des coopératives agricoles constituent une banque ouverte de semences résistantes aux sécheresses et aux maladies.",
+        "impact": 1
+    },
+    {
+        "id": 14,
+        "nom": "Création d'un label numérique responsable",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "La CNIL et l'ADEME élaborent un label évaluant la consommation énergétique, l'accessibilité et le respect de la vie privée des services numériques.",
+        "impact": 1
+    },
+    {
+        "id": 15,
+        "nom": "Premiers quotas carbone expérimentaux",
+        "date": "2028",
+        "lienImage": "",
+        "desc": "Le Danemark et la Finlande expérimentent des budgets carbone individuels volontaires auprès de citoyens participants.",
+        "impact": 1
+    },
+    {
+        "id": 16,
+        "nom": "Accord de Genève sur la taxation des grandes fortunes",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "Sous l'impulsion du Brésil, de la France, de l'Afrique du Sud et d'économistes spécialisés dans les inégalités, une coalition internationale instaure une taxation minimale des patrimoines milliardaires.",
+        "impact": 4
+    },
+    {
+        "id": 17,
+        "nom": "Création des premières zones urbaines sans voiture individuelle",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "Paris, Amsterdam, Barcelone et plusieurs métropoles asiatiques restreignent fortement la circulation automobile privée, avec des exceptions pour les personnes dépendantes et certains professionnels.",
+        "impact": 3
+    },
+    {
+        "id": 18,
+        "nom": "Loi européenne contre l'obsolescence programmée",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "L'Union européenne impose progressivement la disponibilité des pièces détachées pendant dix ans et interdit certaines pratiques empêchant volontairement la réparation.",
+        "impact": 3
+    },
+    {
+        "id": 19,
+        "nom": "Renaissance des trains de nuit",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "Une alliance entre compagnies ferroviaires publiques européennes crée un réseau international de trains de nuit à tarifs accessibles.",
+        "impact": 2
+    },
+    {
+        "id": 20,
+        "nom": "Création d'un passeport environnemental des produits",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "Les industriels européens doivent communiquer l'origine, l'empreinte carbone et les conditions de fabrication de leurs produits.",
+        "impact": 1
+    },
+    {
+        "id": 21,
+        "nom": "Premiers réseaux de récupération de chaleur informatique",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "Des collectivités françaises et scandinaves imposent aux nouveaux centres de données de valoriser leur chaleur lorsque cela est techniquement possible.",
+        "impact": 1
+    },
+    {
+        "id": 22,
+        "nom": "Création des bibliothèques d'objets",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "Des municipalités européennes financent des établissements permettant d'emprunter gratuitement des outils, des appareils électroniques et du matériel de bricolage.",
+        "impact": 1
+    },
+    {
+        "id": 23,
+        "nom": "Premiers marchés publics sans plastique jetable",
+        "date": "2029",
+        "lienImage": "",
+        "desc": "Plusieurs collectivités françaises imposent de nouvelles conditions environnementales à leurs fournisseurs.",
+        "impact": 1
+    },
+    {
+        "id": 24,
+        "nom": "Début d'une baisse durable des émissions mondiales",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "L'Agence internationale de l'énergie confirme que les investissements dans les énergies bas-carbone, l'électrification et la sobriété ont permis d'inverser durablement la tendance mondiale.",
+        "impact": 5
+    },
+    {
+        "id": 25,
+        "nom": "Accord international sur la réduction du trafic aérien",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "Une coalition d'États instaure un quota individuel d'émissions liées aux vols de loisir sur dix ans, accompagné d'exceptions justifiées et d'alternatives ferroviaires.",
+        "impact": 3
+    },
+    {
+        "id": 26,
+        "nom": "Création du Fonds mondial de transition climatique",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "L'ONU, l'Union européenne et plusieurs membres des BRICS+ créent un fonds alimenté notamment par les taxes sur les grandes fortunes et les activités fortement polluantes.",
+        "impact": 4
+    },
+    {
+        "id": 27,
+        "nom": "Développement des conventions citoyennes",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "Plusieurs démocraties rendent obligatoire la consultation d'assemblées citoyennes tirées au sort pour certaines grandes réformes environnementales.",
+        "impact": 3
+    },
+    {
+        "id": 28,
+        "nom": "Programme mondial de restauration des forêts",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "Le Programme des Nations unies pour l'environnement finance la restauration d'écosystèmes dégradés avec les populations locales et autochtones.",
+        "impact": 3
+    },
+    {
+        "id": 29,
+        "nom": "Instauration du droit à la formation continue",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "Plusieurs États européens garantissent aux travailleurs un accès régulier à des formations financées par les entreprises et les pouvoirs publics.",
+        "impact": 2
+    },
+    {
+        "id": 30,
+        "nom": "Création d'un observatoire mondial de la pollution lumineuse",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "L'Union astronomique internationale et le PNUE développent une cartographie publique des zones les plus touchées.",
+        "impact": 1
+    },
+    {
+        "id": 31,
+        "nom": "Expérimentation de cantines scolaires autonomes",
+        "date": "2030",
+        "lienImage": "",
+        "desc": "Des écoles françaises et néerlandaises développent des potagers et des partenariats agricoles locaux pour alimenter leurs cantines.",
+        "impact": 1
+    },
+    {
+        "id": 32,
+        "nom": "Création de l'Alliance mondiale pour l'énergie propre",
+        "date": "2031",
+        "lienImage": "",
+        "desc": "L'UE, la Chine, l'Inde, le Brésil et plusieurs pays africains mutualisent certaines technologies énergétiques et facilitent leur transfert vers les pays en développement.",
+        "impact": 4
+    },
+    {
+        "id": 33,
+        "nom": "Démocratisation de la traduction instantanée",
+        "date": "2031",
+        "lienImage": "",
+        "desc": "Des laboratoires universitaires développent, avec l'UNESCO, des modèles linguistiques ouverts capables de traduire en temps réel plusieurs centaines de langues.",
+        "impact": 3
+    },
+    {
+        "id": 34,
+        "nom": "Loi européenne sur la végétalisation urbaine",
+        "date": "2031",
+        "lienImage": "",
+        "desc": "Les grandes métropoles doivent progressivement atteindre des objectifs minimaux de couverture végétale et de protection contre les canicules.",
+        "impact": 3
+    },
+    {
+        "id": 35,
+        "nom": "Création du registre mondial des bénéficiaires économiques",
+        "date": "2031",
+        "lienImage": "",
+        "desc": "L'OCDE et une coalition d'États établissent un registre destiné à identifier les véritables propriétaires de sociétés et à limiter l'évasion fiscale.",
+        "impact": 3
+    },
+    {
+        "id": 36,
+        "nom": "Développement des réseaux électriques intelligents",
+        "date": "2031",
+        "lienImage": "",
+        "desc": "Les gestionnaires de réseaux européens et asiatiques déploient des systèmes automatisés permettant de mieux équilibrer production et consommation.",
+        "impact": 3
+    },
+    {
+        "id": 37,
+        "nom": "Création d'un standard de sobriété logicielle",
+        "date": "2031",
+        "lienImage": "",
+        "desc": "L'ISO, l'ADEME et des communautés open source définissent des méthodes communes pour mesurer la consommation de ressources des logiciels.",
+        "impact": 1
+    },
+    {
+        "id": 38,
+        "nom": "Accord mondial pour l'accès aux thérapies géniques",
+        "date": "2032",
+        "lienImage": "",
+        "desc": "L'OMS négocie avec les laboratoires pharmaceutiques des mécanismes de licences et de financement permettant de réduire le coût de traitements contre certaines maladies héréditaires.",
+        "impact": 4
+    },
+    {
+        "id": 39,
+        "nom": "Automatisation des métiers dangereux",
+        "date": "2032",
+        "lienImage": "",
+        "desc": "L'Organisation internationale du travail accompagne le déploiement de robots dans les mines, les sites contaminés et les installations industrielles dangereuses.",
+        "impact": 3
+    },
+    {
+        "id": 40,
+        "nom": "Développement de l'enseignement personnalisé",
+        "date": "2032",
+        "lienImage": "",
+        "desc": "L'UNESCO soutient des assistants pédagogiques publics et open source, utilisés en complément des enseignants.",
+        "impact": 3
+    },
+    {
+        "id": 41,
+        "nom": "Création du réseau mondial des médicaments essentiels",
+        "date": "2032",
+        "lienImage": "",
+        "desc": "Des laboratoires publics et des fabricants génériques mutualisent la production de médicaments afin de limiter les pénuries.",
+        "impact": 3
+    },
+    {
+        "id": 42,
+        "nom": "Reconnaissance internationale du droit à la déconnexion",
+        "date": "2032",
+        "lienImage": "",
+        "desc": "L'Organisation internationale du travail adopte une convention protégeant les salariés contre les sollicitations professionnelles abusives en dehors des horaires de travail.",
+        "impact": 2
+    },
+    {
+        "id": 43,
+        "nom": "Premières stations publiques de réparation électronique",
+        "date": "2032",
+        "lienImage": "",
+        "desc": "Des collectivités allemandes et françaises installent des ateliers permettant aux citoyens de réparer leurs appareils à moindre coût.",
+        "impact": 1
+    },
+    {
+        "id": 44,
+        "nom": "Traité de Montréal sur les plastiques à usage unique",
+        "date": "2033",
+        "lienImage": "",
+        "desc": "Plus de 150 États s'accordent sur l'élimination progressive de nombreux plastiques jetables et sur la responsabilité financière de leurs producteurs.",
+        "impact": 4
+    },
+    {
+        "id": 45,
+        "nom": "Création d'une norme universelle pour les batteries",
+        "date": "2033",
+        "lienImage": "",
+        "desc": "Des industriels asiatiques, américains et européens adoptent des standards facilitant le remplacement et le recyclage des batteries.",
+        "impact": 1
+    },
+    {
+        "id": 46,
+        "nom": "Généralisation des bâtiments intelligents",
+        "date": "2033",
+        "lienImage": "",
+        "desc": "Les nouvelles normes de construction imposent des systèmes capables d'adapter le chauffage, la ventilation et l'éclairage à l'occupation réelle des bâtiments.",
+        "impact": 3
+    },
+    {
+        "id": 47,
+        "nom": "Développement des coopératives énergétiques citoyennes",
+        "date": "2033",
+        "lienImage": "",
+        "desc": "Des collectivités et des habitants financent ensemble des installations renouvelables dont les bénéfices sont redistribués localement.",
+        "impact": 2
+    },
+    {
+        "id": 48,
+        "nom": "Loi européenne sur l'interopérabilité numérique",
+        "date": "2033",
+        "lienImage": "",
+        "desc": "L'UE oblige certaines grandes plateformes à permettre le transfert des données et la communication avec des services concurrents.",
+        "impact": 3
+    },
+    {
+        "id": 49,
+        "nom": "Expérimentation de revêtements routiers rafraîchissants",
+        "date": "2033",
+        "lienImage": "",
+        "desc": "L'Espagne et la Grèce testent de nouveaux matériaux permettant de réduire la température des rues pendant les canicules.",
+        "impact": 1
+    },
+    {
+        "id": 50,
+        "nom": "Avancée majeure dans la fusion nucléaire",
+        "date": "2034",
+        "lienImage": "",
+        "desc": "Une collaboration entre des équipes d'ITER, d'universités et de laboratoires privés permet de maintenir des réactions de fusion performantes pendant des durées inédites.",
+        "impact": 3
+    },
+    {
+        "id": 51,
+        "nom": "Développement des transports collectifs autonomes",
+        "date": "2034",
+        "lienImage": "",
+        "desc": "Le Japon, la Corée du Sud et plusieurs pays européens déploient des navettes autonomes dans des zones spécialement aménagées.",
+        "impact": 1
+    },
+    {
+        "id": 52,
+        "nom": "Création du Pacte mondial pour l'eau",
+        "date": "2034",
+        "lienImage": "",
+        "desc": "L'ONU finance des installations de traitement, de recyclage et de distribution de l'eau dans les régions confrontées au stress hydrique.",
+        "impact": 4
+    },
+    {
+        "id": 53,
+        "nom": "Développement des villes du quart d'heure",
+        "date": "2034",
+        "lienImage": "",
+        "desc": "Plusieurs gouvernements financent la réorganisation des villes afin de rapprocher les services essentiels des habitants.",
+        "impact": 3
+    },
+    {
+        "id": 54,
+        "nom": "Création d'une bibliothèque scientifique mondiale",
+        "date": "2034",
+        "lienImage": "",
+        "desc": "L'UNESCO et plusieurs universités mettent en commun des millions de publications et de ressources éducatives librement accessibles.",
+        "impact": 3
+    },
+    {
+        "id": 55,
+        "nom": "Création d'une réserve mondiale de données génétiques végétales",
+        "date": "2034",
+        "lienImage": "",
+        "desc": "Le Réseau mondial des semences libres lance un programme de conservation numérique du patrimoine génétique des plantes cultivées.",
+        "impact": 1
+    },
+    {
+        "id": 56,
+        "nom": "Les énergies fossiles deviennent minoritaires dans la production électrique mondiale",
+        "date": "2035",
+        "lienImage": "",
+        "desc": "L'Agence internationale de l'énergie annonce que le nucléaire, le solaire, l'éolien et l'hydroélectricité représentent désormais la majorité de l'électricité produite.",
+        "impact": 5
+    },
+    {
+        "id": 57,
+        "nom": "Fin de la vente des voitures thermiques neuves dans plusieurs régions",
+        "date": "2035",
+        "lienImage": "",
+        "desc": "L'Union européenne et plusieurs États partenaires mettent en œuvre des restrictions sur les nouvelles immatriculations, tout en privilégiant les transports collectifs.",
+        "impact": 3
+    },
+    {
+        "id": 58,
+        "nom": "Généralisation de la semaine de quatre jours dans certains secteurs",
+        "date": "2035",
+        "lienImage": "",
+        "desc": "Après plusieurs années d'expérimentation, des gouvernements et syndicats négocient une redistribution des gains de productivité liés à l'automatisation.",
+        "impact": 4
+    },
+    {
+        "id": 59,
+        "nom": "Déploiement des premiers vaccins personnalisés contre certains cancers",
+        "date": "2035",
+        "lienImage": "",
+        "desc": "Des laboratoires spécialisés dans l'ARN messager obtiennent des résultats cliniques suffisamment solides pour élargir l'utilisation de ces traitements.",
+        "impact": 4
+    },
+    {
+        "id": 60,
+        "nom": "Création d'un réseau Internet solidaire mondial",
+        "date": "2035",
+        "lienImage": "",
+        "desc": "L'Union internationale des télécommunications coordonne des investissements terrestres et satellitaires pour connecter les populations isolées.",
+        "impact": 3
+    },
+    {
+        "id": 61,
+        "nom": "Accord international contre la déforestation importée",
+        "date": "2035",
+        "lienImage": "",
+        "desc": "Une coalition de pays producteurs et consommateurs impose la traçabilité des matières premières responsables de la destruction des forêts.",
+        "impact": 3
+    },
+    {
+        "id": 62,
+        "nom": "Première certification internationale des IA sobres",
+        "date": "2035",
+        "lienImage": "",
+        "desc": "L'ISO et l'Alliance mondiale pour l'énergie propre établissent une certification évaluant l'efficacité énergétique des modèles d'intelligence artificielle.",
+        "impact": 1
+    },
+    {
+        "id": 63,
+        "nom": "Création d'une contribution internationale sur les bénéfices de l'automatisation",
+        "date": "2036",
+        "lienImage": "",
+        "desc": "Plusieurs États instaurent une contribution sur les gains exceptionnels de productivité liés à l'IA et à la robotisation afin de financer les services publics et les reconversions.",
+        "impact": 4
+    },
+    {
+        "id": 64,
+        "nom": "Développement massif du stockage électrique",
+        "date": "2036",
+        "lienImage": "",
+        "desc": "Des industriels chinois, européens et américains commercialisent des batteries stationnaires moins coûteuses et utilisant davantage de matériaux abondants.",
+        "impact": 4
+    },
+    {
+        "id": 65,
+        "nom": "Mise en service de nouveaux réacteurs nucléaires",
+        "date": "2036",
+        "lienImage": "",
+        "desc": "Plusieurs pays achèvent des programmes de construction de réacteurs de nouvelle génération lancés durant les décennies précédentes.",
+        "impact": 3
+    },
+    {
+        "id": 66,
+        "nom": "Reconnaissance de la santé mentale comme priorité sanitaire",
+        "date": "2036",
+        "lienImage": "",
+        "desc": "L'OMS accompagne l'intégration des consultations psychologiques aux systèmes publics de santé de nombreux pays.",
+        "impact": 3
+    },
+    {
+        "id": 67,
+        "nom": "Démocratisation des prothèses intelligentes",
+        "date": "2036",
+        "lienImage": "",
+        "desc": "Des consortiums médicaux développent des prothèses accessibles, réparables et mieux adaptées aux mouvements naturels.",
+        "impact": 2
+    },
+    {
+        "id": 68,
+        "nom": "Expérimentation de quartiers sans publicité commerciale",
+        "date": "2036",
+        "lienImage": "",
+        "desc": "Plusieurs municipalités européennes remplacent les panneaux publicitaires par des espaces artistiques, culturels et informatifs.",
+        "impact": 1
+    },
+    {
+        "id": 69,
+        "nom": "Le Printemps des libertés",
+        "date": "2037",
+        "lienImage": "",
+        "desc": "Des mouvements populaires, des grèves générales et des mobilisations étudiantes entraînent la chute de plusieurs gouvernements autoritaires. Certaines transitions sont marquées par des affrontements et une forte instabilité.",
+        "impact": 4
+    },
+    {
+        "id": 70,
+        "nom": "Création de l'Alliance internationale des démocraties citoyennes",
+        "date": "2037",
+        "lienImage": "",
+        "desc": "Plusieurs démocraties et États en transition mutualisent leurs moyens de lutte contre la corruption et accompagnent l'organisation d'élections libres.",
+        "impact": 3
+    },
+    {
+        "id": 71,
+        "nom": "Adoption du droit à l'anonymat numérique",
+        "date": "2037",
+        "lienImage": "",
+        "desc": "Une coalition européenne, soutenue par la CNIL et des associations de défense des libertés, protège davantage l'utilisation anonyme ou pseudonyme des services numériques lorsque l'identification n'est pas nécessaire.",
+        "impact": 3
+    },
+    {
+        "id": 72,
+        "nom": "Commercialisation massive d'appareils électroniques modulaires",
+        "date": "2037",
+        "lienImage": "",
+        "desc": "Sous l'effet des lois sur la réparabilité, plusieurs fabricants proposent des ordinateurs et smartphones conçus pour être utilisés pendant plus de dix ans.",
+        "impact": 3
+    },
+    {
+        "id": 73,
+        "nom": "Création des archives numériques de l'humanité",
+        "date": "2037",
+        "lienImage": "",
+        "desc": "L'UNESCO coordonne la numérisation et la conservation distribuée du patrimoine culturel mondial.",
+        "impact": 1
+    },
+    {
+        "id": 74,
+        "nom": "Création du passeport citoyen des compétences",
+        "date": "2037",
+        "lienImage": "",
+        "desc": "L'UNESCO expérimente un document numérique permettant de faire reconnaître des compétences acquises en dehors des parcours scolaires traditionnels.",
+        "impact": 1
+    },
+    {
+        "id": 75,
+        "nom": "Premières applications industrielles significatives de l'informatique quantique",
+        "date": "2038",
+        "lienImage": "",
+        "desc": "Des laboratoires européens, américains et asiatiques démontrent un avantage pratique dans certains calculs scientifiques spécialisés.",
+        "impact": 3
+    },
+    {
+        "id": 76,
+        "nom": "Développement accéléré de nouveaux médicaments",
+        "date": "2038",
+        "lienImage": "",
+        "desc": "Des consortiums pharmaceutiques publics et privés utilisent l'IA et les simulations moléculaires pour réduire les délais de découverte de certains traitements.",
+        "impact": 3
+    },
+    {
+        "id": 77,
+        "nom": "Présence humaine régulière sur la Lune",
+        "date": "2038",
+        "lienImage": "",
+        "desc": "La NASA, l'ESA et leurs partenaires réalisent des missions habitées régulières dans le cadre de programmes scientifiques internationaux.",
+        "impact": 3
+    },
+    {
+        "id": 78,
+        "nom": "Création du bouclier planétaire d'observation",
+        "date": "2038",
+        "lienImage": "",
+        "desc": "Les agences spatiales internationales mutualisent leurs instruments de détection des astéroïdes potentiellement dangereux.",
+        "impact": 2
+    },
+    {
+        "id": 79,
+        "nom": "Création d'un système mondial d'alerte climatique",
+        "date": "2038",
+        "lienImage": "",
+        "desc": "L'Organisation météorologique mondiale relie les satellites et les systèmes nationaux d'alerte afin d'anticiper les catastrophes naturelles.",
+        "impact": 4
+    },
+    {
+        "id": 80,
+        "nom": "Première restauration de récifs assistée par des robots",
+        "date": "2038",
+        "lienImage": "",
+        "desc": "Des chercheurs australiens utilisent des robots sous-marins pour faciliter la restauration de certaines zones de la Grande Barrière de corail.",
+        "impact": 1
+    },
+    {
+        "id": 81,
+        "nom": "Traité de Lisbonne pour la protection des océans",
+        "date": "2039",
+        "lienImage": "",
+        "desc": "Une coalition internationale étend les réserves marines et renforce les sanctions contre la pêche illégale et la destruction des fonds marins.",
+        "impact": 4
+    },
+    {
+        "id": 82,
+        "nom": "Interdiction de certaines pratiques de pêche destructrices",
+        "date": "2039",
+        "lienImage": "",
+        "desc": "Sous la pression d'ONG environnementales et de communautés de pêcheurs, plusieurs États interdisent le chalutage de fond dans les écosystèmes les plus vulnérables.",
+        "impact": 3
+    },
+    {
+        "id": 83,
+        "nom": "Décarbonation partielle du transport maritime",
+        "date": "2039",
+        "lienImage": "",
+        "desc": "L'Organisation maritime internationale impose de nouvelles normes favorisant les carburants bas-carbone et l'assistance vélique.",
+        "impact": 3
+    },
+    {
+        "id": 84,
+        "nom": "Premières opérations régulières de récupération des débris spatiaux",
+        "date": "2039",
+        "lienImage": "",
+        "desc": "L'ESA, le Japon et des entreprises spécialisées mettent en service des missions de retrait de satellites hors d'usage.",
+        "impact": 2
+    },
+    {
+        "id": 85,
+        "nom": "Création du réseau mondial des matériaux recyclés",
+        "date": "2039",
+        "lienImage": "",
+        "desc": "Les industriels mettent en place un système international de traçabilité et d'échange des matières premières issues du recyclage.",
+        "impact": 1
+    },
+    {
+        "id": 86,
+        "nom": "Création d'un label international pour les satellites recyclables",
+        "date": "2039",
+        "lienImage": "",
+        "desc": "L'ESA et plusieurs agences spatiales encouragent la conception de satellites facilitant leur récupération ou leur élimination en fin de vie.",
+        "impact": 1
+    },
+    {
+        "id": 87,
+        "nom": "Réduction de 40 % des émissions mondiales de CO₂ par rapport à 2026",
+        "date": "2040",
+        "lienImage": "",
+        "desc": "L'ONU confirme que les transformations énergétiques, industrielles et agricoles ont permis une diminution historique des émissions annuelles.",
+        "impact": 5
+    },
+    {
+        "id": 88,
+        "nom": "Rétablissement de la couche d'ozone dans une grande partie du monde",
+        "date": "2040",
+        "lienImage": "",
+        "desc": "L'Organisation météorologique mondiale confirme un retour proche des niveaux de 1980 dans de nombreuses régions, grâce notamment au protocole de Montréal de 1987. Les régions polaires nécessitent encore du temps.",
+        "impact": 4
+    },
+    {
+        "id": 89,
+        "nom": "Élimination de l'extrême pauvreté énergétique dans plusieurs régions",
+        "date": "2040",
+        "lienImage": "",
+        "desc": "Le Fonds mondial de transition climatique finance des réseaux électriques décentralisés et des installations renouvelables accessibles aux populations les plus pauvres.",
+        "impact": 4
+    },
+    {
+        "id": 90,
+        "nom": "Création d'un statut international pour les réfugiés climatiques",
+        "date": "2040",
+        "lienImage": "",
+        "desc": "Les Nations unies adoptent un accord garantissant une protection juridique aux personnes contraintes de quitter durablement leur territoire à cause du dérèglement climatique.",
+        "impact": 4
+    },
+    {
+        "id": 91,
+        "nom": "Retour de plusieurs espèces menacées",
+        "date": "2040",
+        "lienImage": "",
+        "desc": "L'UICN et les associations de protection de la nature constatent le rétablissement de certaines populations animales grâce à la restauration de leurs habitats.",
+        "impact": 3
+    },
+    {
+        "id": 92,
+        "nom": "Revalorisation des métiers du soin et de l'éducation",
+        "date": "2040",
+        "lienImage": "",
+        "desc": "Plusieurs États réorientent une partie des recettes fiscales issues de l'automatisation vers les enseignants, les soignants et les travailleurs sociaux.",
+        "impact": 3
+    },
+    {
+        "id": 93,
+        "nom": "Ouverture des premières réserves urbaines nocturnes",
+        "date": "2040",
+        "lienImage": "",
+        "desc": "Des municipalités européennes limitent l'éclairage artificiel dans certains quartiers afin de protéger les insectes et les animaux nocturnes.",
+        "impact": 1
+    },
+    {
+        "id": 94,
+        "nom": "Première centrale pilote à fusion raccordée au réseau électrique",
+        "date": "2041",
+        "lienImage": "",
+        "desc": "Un consortium international parvient à fournir régulièrement de l'électricité issue de la fusion nucléaire. L'installation reste coûteuse et expérimentale.",
+        "impact": 4
+    },
+    {
+        "id": 95,
+        "nom": "Installation d'une base scientifique lunaire semi-permanente",
+        "date": "2041",
+        "lienImage": "",
+        "desc": "La NASA, l'ESA et plusieurs partenaires internationaux établissent une infrastructure permettant des séjours scientifiques prolongés sur la Lune.",
+        "impact": 3
+    },
+    {
+        "id": 96,
+        "nom": "Création de l'Organisation mondiale des technologies ouvertes",
+        "date": "2041",
+        "lienImage": "",
+        "desc": "Plusieurs États et universités mutualisent des brevets stratégiques concernant l'énergie, l'agriculture et la médecine.",
+        "impact": 3
+    },
+    {
+        "id": 97,
+        "nom": "Développement des réseaux d'eau en circuit fermé",
+        "date": "2041",
+        "lienImage": "",
+        "desc": "Israël, Singapour et plusieurs pays méditerranéens partagent leurs technologies de recyclage de l'eau avec les régions souffrant de sécheresses chroniques.",
+        "impact": 3
+    },
+    {
+        "id": 98,
+        "nom": "Déploiement de nouvelles missions robotiques sur Mars",
+        "date": "2041",
+        "lienImage": "",
+        "desc": "Des agences spatiales envoient des robots autonomes capables de mener des recherches scientifiques prolongées.",
+        "impact": 2
+    },
+    {
+        "id": 99,
+        "nom": "Création d'une bibliothèque mondiale de brevets expirés",
+        "date": "2041",
+        "lienImage": "",
+        "desc": "L'Organisation mondiale des technologies ouvertes centralise les inventions tombées dans le domaine public pour faciliter leur réutilisation.",
+        "impact": 1
+    },
+    {
+        "id": 100,
+        "nom": "Quasi-éradication de la faim chronique dans le monde",
+        "date": "2042",
+        "lienImage": "",
+        "desc": "La FAO et le Programme alimentaire mondial annoncent une réduction historique de la sous-alimentation grâce aux investissements agricoles, aux systèmes de distribution et aux programmes de lutte contre la pauvreté. Des crises alimentaires locales subsistent.",
+        "impact": 5
+    },
+    {
+        "id": 101,
+        "nom": "Éradication mondiale de la poliomyélite sauvage",
+        "date": "2042",
+        "lienImage": "",
+        "desc": "L'OMS confirme l'interruption durable de la circulation des poliovirus sauvages grâce aux campagnes internationales de vaccination et de surveillance.",
+        "impact": 4
+    },
+    {
+        "id": 102,
+        "nom": "Généralisation de la médecine préventive",
+        "date": "2042",
+        "lienImage": "",
+        "desc": "Plusieurs systèmes de santé financent des examens réguliers et des dispositifs de détection précoce afin d'intervenir avant l'apparition de complications graves.",
+        "impact": 3
+    },
+    {
+        "id": 103,
+        "nom": "Création du programme mondial contre l'isolement social",
+        "date": "2042",
+        "lienImage": "",
+        "desc": "L'OMS et des collectivités développent des espaces communautaires, des logements intergénérationnels et des services de proximité.",
+        "impact": 2
+    },
+    {
+        "id": 104,
+        "nom": "Développement de la détection précoce des cancers",
+        "date": "2042",
+        "lienImage": "",
+        "desc": "Des tests sanguins validés cliniquement permettent de détecter plus tôt certains cancers auparavant difficiles à identifier.",
+        "impact": 4
+    },
+    {
+        "id": 105,
+        "nom": "Premiers centres municipaux de lutte contre l'isolement",
+        "date": "2042",
+        "lienImage": "",
+        "desc": "Des collectivités japonaises et françaises expérimentent des lieux de rencontre et d'entraide entre générations.",
+        "impact": 1
+    },
+    {
+        "id": 106,
+        "nom": "Accord mondial sur la sortie du charbon",
+        "date": "2043",
+        "lienImage": "",
+        "desc": "Les principaux pays consommateurs s'engagent à fermer progressivement leurs dernières centrales à charbon dépourvues de dispositifs efficaces de réduction des émissions.",
+        "impact": 5
+    },
+    {
+        "id": 107,
+        "nom": "Interdiction de la publicité pour certains produits fortement polluants",
+        "date": "2043",
+        "lienImage": "",
+        "desc": "Une coalition d'États applique aux activités les plus émettrices des restrictions publicitaires inspirées de celles concernant le tabac.",
+        "impact": 3
+    },
+    {
+        "id": 108,
+        "nom": "Démocratisation des panneaux solaires à haut rendement",
+        "date": "2043",
+        "lienImage": "",
+        "desc": "Les recherches sur les cellules photovoltaïques tandem permettent une production électrique accrue sur des surfaces équivalentes.",
+        "impact": 3
+    },
+    {
+        "id": 109,
+        "nom": "Loi internationale contre la destruction injustifiée des bâtiments",
+        "date": "2043",
+        "lienImage": "",
+        "desc": "Plusieurs États imposent une étude de réhabilitation avant toute démolition importante, afin de limiter les déchets et la consommation de matériaux.",
+        "impact": 2
+    },
+    {
+        "id": 110,
+        "nom": "Création d'un standard universel d'accessibilité",
+        "date": "2043",
+        "lienImage": "",
+        "desc": "L'ONU et les associations de personnes handicapées élaborent des normes communes pour les infrastructures et les services numériques.",
+        "impact": 3
+    },
+    {
+        "id": 111,
+        "nom": "Création d'un indice de durabilité des logiciels",
+        "date": "2043",
+        "lienImage": "",
+        "desc": "L'Organisation mondiale des technologies ouvertes évalue la durée du support, la compatibilité avec les anciens appareils et la consommation de ressources des logiciels.",
+        "impact": 1
+    },
+    {
+        "id": 112,
+        "nom": "Inversion de la tendance mondiale à la perte de biodiversité",
+        "date": "2044",
+        "lienImage": "",
+        "desc": "Le Programme des Nations unies pour l'environnement constate une amélioration de plusieurs indicateurs mondiaux grâce aux réserves naturelles, à la restauration des habitats et à la réduction de certaines pollutions.",
+        "impact": 5
+    },
+    {
+        "id": 113,
+        "nom": "Réduction historique de la pollution plastique marine",
+        "date": "2044",
+        "lienImage": "",
+        "desc": "Les programmes de prévention, de collecte et de substitution des plastiques permettent de diminuer fortement les nouveaux rejets dans les océans.",
+        "impact": 4
+    },
+    {
+        "id": 114,
+        "nom": "Développement de corridors écologiques internationaux",
+        "date": "2044",
+        "lienImage": "",
+        "desc": "Plusieurs États africains, européens et sud-américains relient leurs réserves naturelles pour permettre la migration et la reproduction des espèces.",
+        "impact": 3
+    },
+    {
+        "id": 115,
+        "nom": "Réduction de moitié de l'utilisation des pesticides les plus dangereux",
+        "date": "2044",
+        "lienImage": "",
+        "desc": "La FAO accompagne les agriculteurs dans l'adoption de méthodes biologiques, de systèmes de précision et de variétés plus résistantes.",
+        "impact": 4
+    },
+    {
+        "id": 116,
+        "nom": "Reconnaissance juridique de certains écosystèmes",
+        "date": "2044",
+        "lienImage": "",
+        "desc": "Plusieurs États accordent un statut juridique particulier à des fleuves, des forêts et des zones naturelles afin de renforcer leur protection devant les tribunaux.",
+        "impact": 3
+    },
+    {
+        "id": 117,
+        "nom": "Création d'un atlas sonore de la biodiversité",
+        "date": "2044",
+        "lienImage": "",
+        "desc": "L'UICN et des universités enregistrent les sons des écosystèmes afin de suivre l'évolution des populations animales.",
+        "impact": 1
+    },
+    {
+        "id": 118,
+        "nom": "Réforme historique de l'ONU",
+        "date": "2045",
+        "lienImage": "",
+        "desc": "À l'occasion de son centenaire, les États membres adoptent une réforme améliorant la représentation des pays africains, asiatiques et sud-américains et encadrant davantage l'utilisation du droit de veto.",
+        "impact": 5
+    },
+    {
+        "id": 119,
+        "nom": "Signature du Pacte de Nairobi pour la paix",
+        "date": "2045",
+        "lienImage": "",
+        "desc": "L'ONU, l'Union africaine, l'UE et plusieurs membres des BRICS+ mettent en place de nouveaux mécanismes de médiation et de reconstruction dans les régions touchées par des conflits.",
+        "impact": 4
+    },
+    {
+        "id": 120,
+        "nom": "Résolution de plusieurs conflits territoriaux historiques",
+        "date": "2045",
+        "lienImage": "",
+        "desc": "Des négociations internationales aboutissent à des accords de paix, accompagnés de garanties de sécurité, de mécanismes de justice et de programmes de reconstruction.",
+        "impact": 4
+    },
+    {
+        "id": 121,
+        "nom": "Création d'un tribunal international spécialisé dans les crimes environnementaux",
+        "date": "2045",
+        "lienImage": "",
+        "desc": "Une coalition d'États établit une juridiction chargée de juger les destructions environnementales les plus graves relevant de sa compétence.",
+        "impact": 4
+    },
+    {
+        "id": 122,
+        "nom": "Instauration d'un socle universel de services essentiels",
+        "date": "2045",
+        "lienImage": "",
+        "desc": "Les États signataires d'un nouvel accord international s'engagent à garantir progressivement l'accès à l'eau, à l'alimentation, à l'éducation, aux soins et à l'énergie.",
+        "impact": 4
+    },
+    {
+        "id": 123,
+        "nom": "Généralisation des outils de transparence démocratique",
+        "date": "2045",
+        "lienImage": "",
+        "desc": "Des administrations utilisent des systèmes d'IA auditables pour expliquer les décisions politiques, les budgets et les conséquences des nouvelles lois.",
+        "impact": 3
+    },
+    {
+        "id": 124,
+        "nom": "Ouverture des archives publiques du centenaire de l'ONU",
+        "date": "2045",
+        "lienImage": "",
+        "desc": "L'UNESCO et les Nations unies rendent accessibles de nouveaux documents historiques numérisés retraçant un siècle de coopération internationale.",
+        "impact": 1
+    },
+    {
+        "id": 125,
+        "nom": "Première démonstration de rentabilité économique de la fusion nucléaire",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "Un consortium scientifique et industriel international démontre qu'une centrale pilote pourrait atteindre un coût de production compétitif dans certaines conditions. La construction de nouvelles centrales est annoncée, bien que la généralisation reste à venir.",
+        "impact": 5
+    },
+    {
+        "id": 126,
+        "nom": "Réduction de 55 % des émissions mondiales de CO₂ par rapport à 2026",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "Le GIEC confirme que les politiques énergétiques et environnementales ont considérablement réduit les émissions annuelles et amélioré les perspectives climatiques à long terme.",
+        "impact": 5
+    },
+    {
+        "id": 127,
+        "nom": "Accès quasi universel à Internet",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "L'Union internationale des télécommunications annonce que près de 99 % de la population mondiale dispose d'un accès au réseau.",
+        "impact": 4
+    },
+    {
+        "id": 128,
+        "nom": "Quasi-éradication de l'extrême pauvreté",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "La Banque mondiale constate une réduction historique de l'extrême pauvreté grâce aux programmes sociaux, à l'accès à l'énergie, à l'éducation et aux investissements internationaux.",
+        "impact": 5
+    },
+    {
+        "id": 129,
+        "nom": "Accès quasi universel à l'eau potable",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "L'OMS et l'UNICEF annoncent que les investissements réalisés depuis le Pacte mondial pour l'eau ont permis de fournir un accès sécurisé à l'immense majorité de la population mondiale.",
+        "impact": 5
+    },
+    {
+        "id": 130,
+        "nom": "Réduction historique du travail des enfants",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "L'Organisation internationale du travail constate que les politiques de scolarisation, de protection sociale et de contrôle des chaînes de production ont presque éliminé les formes les plus graves du travail des enfants.",
+        "impact": 4
+    },
+    {
+        "id": 131,
+        "nom": "Automatisation d'une grande partie des tâches pénibles",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "Les avancées robotiques permettent de limiter l'exposition humaine aux travaux dangereux, tandis que les accords sociaux facilitent les reconversions professionnelles.",
+        "impact": 4
+    },
+    {
+        "id": 132,
+        "nom": "Amélioration de l'espérance de vie en bonne santé",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "L'OMS attribue cette progression à la médecine préventive, à l'amélioration de l'alimentation, à la réduction de la pollution et à l'accès aux soins.",
+        "impact": 4
+    },
+    {
+        "id": 133,
+        "nom": "Réduction massive de la pollution atmosphérique urbaine",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "L'abandon progressif des combustibles fossiles, la diminution du trafic automobile et la végétalisation améliorent la qualité de l'air dans les grandes métropoles.",
+        "impact": 4
+    },
+    {
+        "id": 134,
+        "nom": "Proclamation de la Déclaration universelle des droits des générations futures",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "L'Assemblée générale des Nations unies adopte une déclaration reconnaissant la responsabilité des sociétés actuelles envers les personnes qui naîtront dans les décennies et les siècles suivants.",
+        "impact": 4
+    },
+    {
+        "id": 135,
+        "nom": "Création de la première capsule temporelle numérique mondiale",
+        "date": "2046",
+        "lienImage": "",
+        "desc": "Les Archives numériques de l'humanité collectent des témoignages de citoyens du monde entier destinés aux générations de 2100.",
+        "impact": 1
+    }
+]
