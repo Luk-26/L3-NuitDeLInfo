@@ -1078,5 +1078,173 @@
         "lienImage": "",
         "desc": "Les Archives numériques de l'humanité collectent des témoignages de citoyens du monde entier destinés aux générations de 2100.",
         "impact": 1
+    },
+    {
+        "id": 136,
+        "nom": "L'entrée dans l'ère du Web participatif et l'alerte climatique économique",
+        "date": "2006",
+        "lienImage": "",
+        "desc": "Le lancement de Twitter et le rachat de YouTube démocratisent la diffusion instantanée d'information par les citoyens, tandis que le rapport Stern installe durablement le climat au cœur des calculs économiques mondiaux.",
+        "impact": 5
+    },
+    {
+        "id": 137,
+        "nom": "La révolution de l'informatique mobile et le consensus scientifique climatique",
+        "date": "2007",
+        "lienImage": "",
+        "desc": "L'arrivée de l'iPhone et d'Android amorce la généralisation du smartphone et de l'accès permanent à Internet ; parallèlement, le rapport du GIEC ancre la responsabilité humaine du réchauffement dans les politiques publiques.",
+        "impact": 3
+    },
+    {
+        "id": 138,
+        "nom": "La perte de confiance financière et l'essor des écosystèmes numériques",
+        "date": "2008",
+        "lienImage": "",
+        "desc": "La faillite de Lehman Brothers provoque une crise économique mondiale durable, renforçant le rôle interventionniste des banques centrales et des États, tout en faisant naître l'économie des applications mobiles et l'idée des cryptomonnaies (livre blanc du Bitcoin).",
+        "impact": 3
+    },
+    {
+        "id": 139,
+        "nom": "La normalisation de la finance décentralisée et du haut débit mobile",
+        "date": "2009",
+        "lienImage": "",
+        "desc": "La mise en route du réseau Bitcoin et le déploiement des premiers réseaux 4G LTE posent les bases des échanges numériques sans intermédiaire et de la consommation vidéo mobile de masse.",
+        "impact": 3
+    },
+    {
+        "id": 140,
+        "nom": "La transparence radicale et l'essor du cloud",
+        "date": "2010",
+        "lienImage": "",
+        "desc": "Les révélations de WikiLeaks bouleversent les pratiques diplomatiques et la sécurité de l'information, tandis que la montée du cloud computing et des réseaux sociaux transforme l'organisation numérique des entreprises et des sociétés.",
+        "impact": 3
+    },
+    {
+        "id": 141,
+        "nom": "La déstabilisation durable du Moyen-Orient et le recul du nucléaire civil",
+        "date": "2011",
+        "lienImage": "",
+        "desc": "Les révolutions du Printemps arabe ouvrent une décennie de conflits prolongés (notamment en Syrie et en Libye) et de crises migratoires, tandis que la catastrophe de Fukushima pousse plusieurs pays à revoir leurs politiques énergétiques.",
+        "impact": 3
+    },
+    {
+        "id": 142,
+        "nom": "Le durcissement des grandes puissances et la validation du modèle standard",
+        "date": "2012",
+        "lienImage": "",
+        "desc": "L'arrivée au pouvoir de Xi Jinping en Chine et le retour de Vladimir Poutine en Russie amorcent un monde plus compétitif et souverainiste, pendant que la découverte du boson de Higgs ouvre une nouvelle étape en physique fondamentale.",
+        "impact": 3
+    },
+    {
+        "id": 143,
+        "nom": "La prise de conscience mondiale sur la surveillance numérique",
+        "date": "2013",
+        "lienImage": "",
+        "desc": "Les révélations d'Edward Snowden entraînent une généralisation du chiffrement sur Internet et l'émergence de lois strictes sur la protection des données personnelles et la souveraineté numérique.",
+        "impact": 3
+    },
+    {
+        "id": 144,
+        "nom": "La fin de la paix post-Guerre froide en Europe",
+        "date": "2014",
+        "lienImage": "",
+        "desc": "L'annexion de la Crimée et le conflit dans le Donbass brisent l'architecture de sécurité européenne, relançant les sanctions économiques et le réarmement progressif des États.",
+        "impact": 3
+    },
+    {
+        "id": 145,
+        "nom": "La fixation d'un cap climatique mondial et le durcissement sécuritaire",
+        "date": "2015",
+        "lienImage": "",
+        "desc": "L'Accord de Paris (COP21) devient la référence diplomatique mondiale pour la décarbonation, tandis que la crise migratoire européenne et la vague d'attentats transforment durablement les politiques frontalières et sécuritaires.",
+        "impact": 4
+    },
+    {
+        "id": 146,
+        "nom": "La montée du populisme et le décollage de l'intelligence artificielle moderne",
+        "date": "2016",
+        "lienImage": "",
+        "desc": "Le Brexit et l'élection de Donald Trump remettent en cause le libre-échange et le multilatéralisme traditionnel, alors que la victoire d'Alpha GO illustre le potentiel stratégique de l'apprentissage profond (Deep Learning).",
+        "impact": 4
+    },
+    {
+        "id": 147,
+        "nom": "La transformation des normes sociales et le renouveau des cryptomonnaies",
+        "date": "2017",
+        "lienImage": "",
+        "desc": "Le mouvement #MeToo redéfinit durablement les rapports sociaux, professionnels et juridiques face aux violences sexistes, tandis que la flambée des cryptomonnaies attire l'attention des régulateurs financiers mondiaux.",
+        "impact": 3
+    },
+    {
+        "id": 148,
+        "nom": "Le retour du protectionnisme et l'essor de l'édition génétique",
+        "date": "2018",
+        "lienImage": "",
+        "desc": "La guerre commerciale entre les États-Unis et la Chine fragilise la mondialisation industrielle, pendant que les progrès de l'outil CRISPR accélèrent la recherche biomédicale et les débats éthiques sur le génome.",
+        "impact": 3
+    },
+    {
+        "id": 149,
+        "nom": "La mobilisation climatique de la jeunesse et la contestation sociale globale",
+        "date": "2019",
+        "lienImage": "",
+        "desc": "Les grèves pour le climat et les mouvements citoyens sur plusieurs continents placent la justice sociale et environnementale au premier plan de l'agenda politique.",
+        "impact": 4
+    },
+    {
+        "id": 150,
+        "nom": "La généralisation du télétravail et le retour de l'État-providence",
+        "date": "2020",
+        "lienImage": "",
+        "desc": "La pandémie de Covid-19 ancre durablement le travail hybride, le commerce en ligne et les plans de relance publics massifs, tout en révélant la dépendance industrielle des États.",
+        "impact": 5
+    },
+    {
+        "id": 151,
+        "nom": "La fracture vaccinale et le repli stratégique occidental",
+        "date": "2021",
+        "lienImage": "",
+        "desc": "Les campagnes de vaccination permettent la réouverture progressive des économies mais creusent les inégalités Nord-Sud, tandis que le retrait d'Afghanistan symbolise la fin d'une ère d'interventions militaires occidentales.",
+        "impact": 3
+    },
+    {
+        "id": 152,
+        "nom": "La fin de l'énergie bon marché et la recomposition des alliances",
+        "date": "2022",
+        "lienImage": "",
+        "desc": "L'invasion de l'Ukraine par la Russie déclenche une crise énergétique mondiale, accélère la transition vers d'autres fournisseurs et relance l'inflation et les budgets de défense en Europe.",
+        "impact": 5
+    },
+    {
+        "id": 153,
+        "nom": "L'irruption de l'IA générative dans le quotidien et le travail",
+        "date": "2023",
+        "lienImage": "",
+        "desc": "La démocratisation des grands modèles de langage transforme la productivité, l'éducation, la création numérique et impose les premières régulations mondiales sur l'intelligence artificielle.",
+        "impact": 5
+    },
+    {
+        "id": 154,
+        "nom": "Le franchissement du seuil climatique de +1,5 °C et les bascules électorales",
+        "date": "2024",
+        "lienImage": "",
+        "desc": "Le dépassement symbolique des +1,5 °C sur une année calendaire intensifie les coûts d'adaptation climatique, tandis qu'une année électorale mondiale historique redessine les équilibres politiques dans de nombreuses démocraties.",
+        "impact": 4
+    },
+    {
+        "id": 155,
+        "nom": "La fragmentation commerciale et la course aux infrastructures numériques",
+        "date": "2025",
+        "lienImage": "",
+        "desc": "La multiplication des barrières douanières et des alliances bilatérales rebat les cartes des échanges mondiaux, pendant que l'explosion des centres de données fait de l'accès à l'électricité et aux semi-conducteurs un enjeu géostratégique majeur.",
+        "impact": 4
+    },
+    {
+        "id": 156,
+        "nom": "L'ancrage d'un ordre multipolaire et l'accélération spatiale",
+        "date": "2026",
+        "lienImage": "",
+        "desc": "La multiplication d'accords commerciaux régionaux (comme entre l'Inde et l'UE), les recompositions diplomatiques et le retour des vols habités vers l'espace lointain (programme Artémis) confirment un monde moins unipolaire et plus compétitif sur les plans technologique et stratégique.",
+        "impact": 4
     }
 ]
